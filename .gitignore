@@ -1,0 +1,10 @@
+# Third-party papers, page renders and text extractions: reading copies, not ours to redistribute.
+# Recreate with scripts/fetch_sources.sh and scripts/render_figures.sh.
+Research/
+
+# The Tavole Palatine UAV survey (3.4 GB). Download from Mendeley Data; see
+# docs/metapontion/TAVOLE-PALATINE-SURVEY.md.
+data/
+
+.DS_Store
+__pycache__/

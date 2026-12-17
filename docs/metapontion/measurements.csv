@@ -1,0 +1,73 @@
+asset_id,district,component,date_range_bce,source_id,page_figure,measured_value,confidence,interpretation_note
+city.extent.ew,city,extent wall to coast east-west,580-560 onward,CONTE,p. 32,1200 m,inferred,after De Stefano 2020; not checked in the original
+city.extent.ns,city,extent north-south,580-560 onward,CONTE,p. 32,1600 m,inferred,after De Stefano 2020; not checked in the original
+wall.first.height,city wall,first boundary wall preserved height,late 7th-early 6th,CONTE,p. 26,0.80 m,documented,single dry-laid course; west and north sides only
+wall.first.thickness,city wall,first boundary wall maximum thickness,late 7th-early 6th,CONTE,p. 26,0.90 m,documented,
+wall.ditch.offset,city wall,distance of ditch from wall,580-560 onward,CONTE,p. 32,12 m,documented,ditch bends outward at the south-west corner (Favale)
+street.plateiaA.width,streets,Plateia A width,560-510,CONTE,p. 37,18.10 m,documented,which edges are measured is not stated; verify in Mertens 2006 pp. 315-323
+street.plateiaIII.width,streets,Plateia III width,560-510,CONTE,p. 37,22 m,documented,which edges are measured is not stated
+street.plateiaIV.offset,streets,Plateia IV distance east of Plateia III,560-510?,CONTE,p. 37,263 m,inferred,date of Plateia IV given as possible
+street.plateiaB.offset,streets,Plateia B distance south of Plateia A,560-510?,CONTE,p. 37,385 m,inferred,date of Plateia B given as possible
+street.stenopoi.lot,streets,lot width between minor east-west streets,by later 4th century,CONTE,pp. 22 and 49,35 m,documented,full build-out is 4th century; use as block module only
+templeA.I.plan,urban sanctuary,Temple A I overall,570-540,CONTE; PERSEUS-A,p. 33,23.20 x 46.40 m,documented,foundation trenches only; never completed
+templeA.II.plan,urban sanctuary,Temple A II plan,from c. 540,CONTE,p. 39,20.55 x 49.82 m,inferred,boundary measured not stated
+templeA.II.foundations,urban sanctuary,Temple A II foundations overall,from c. 540,PERSEUS-A,dimensions,52.50 x 22.60-22.80 m,documented,
+templeA.II.stylobate,urban sanctuary,Temple A II stylobate,from c. 540,PERSEUS-A,dimensions,c. 50.00 x 20.50 m,inferred,calculated; stylobate not preserved
+templeA.II.columns,urban sanctuary,Temple A II exterior columns,from c. 540,SASSU; PERSEUS-A,p. 5,8 x 17,inferred,double row on the east front
+templeA.II.interaxial.front,urban sanctuary,Temple A II column spacing on fronts,from c. 540,PERSEUS-A,dimensions,c. 2.62 m,inferred,calculated
+templeA.II.interaxial.flank,urban sanctuary,Temple A II column spacing on flanks,from c. 540,PERSEUS-A,dimensions,c. 3.02 m,inferred,calculated
+templeA.II.column.lower,urban sanctuary,Temple A II column base diameter,from c. 540,PERSEUS-A,dimensions,1.36 m,inferred,maximum; calculated
+templeA.II.column.upper,urban sanctuary,Temple A II column top diameter,from c. 540,PERSEUS-A,dimensions,0.98-1.00 m,documented,
+templeA.II.cella.columns,urban sanctuary,Temple A II interior columns per side,from c. 540,PERSEUS-A,plan,7 per side,inferred,from width of cella foundations
+templeA.altar,urban sanctuary,Altar of Temple A,with A II,CONTE; SASSU,p. 39 n. 191; p. 5,4.75 x 20.30 m,documented,table altar with triglyph frieze; on the older east-west axis
+templeB.I.foundations,urban sanctuary,Temple B I foundations,c. 560,PERSEUS-B,dimensions,19.85 x 38.40 m,documented,CONTE gives 38.30 m
+templeB.I.columns,urban sanctuary,Temple B I intended columns,c. 560,PERSEUS-B,dimensions,9 x 17,inferred,never erected
+templeB.I.interaxial,urban sanctuary,Temple B I column spacing,c. 560,PERSEUS-B,dimensions,2.28 m fronts; 2.295 m flanks,inferred,
+templeB.I.shafts,urban sanctuary,Temple B I monolithic shaft height,c. 560,SASSU,p. 5,4 m,documented,unfluted; reused in B II foundations
+templeB.II.foundations,urban sanctuary,Temple B II foundations,from c. 530,CONTE; PERSEUS-B,p. 38,19.85 x 41.60 m,documented,extended 3.30 m east of B I
+templeB.II.columns,urban sanctuary,Temple B II columns,from c. 530,SASSU; PERSEUS-B,p. 6,7 x 15,inferred,Perseus marks with a question mark; flanks and rear are half-columns on a closed wall
+templeC.I.plan,urban sanctuary,Temple C I oikos,580-570 or c. 600,CONTE,p. 32,9.30 x 7.30 m,documented,PERSEUS-C gives 9.30 x 6.40 m
+templeC.I.plan.alt,urban sanctuary,Temple C I oikos,c. 600,PERSEUS-C,dimensions,9.30 x 6.40 m,documented,conflicts with CONTE
+templeD.plan,urban sanctuary,Temple D,480-470 or later,CONTE,p. 45,15.70 x 39.26 m,inferred,excluded from c. 500 scene
+templeD.plan.alt,urban sanctuary,Temple D axial plan and foundations,c. 475,PERSEUS-D,dimensions,14.75 x 38.40 m axial; 17.90 x 41.60 m foundations,inferred,excluded from c. 500 scene
+temenos.rebuild.thickness,urban sanctuary,rebuilt temenos wall thickness,early 5th,CONTE,p. 45,c. 1 m,documented,later than the snapshot
+ekk.ikria.extent,agora,charred timber of first grandstand,destroyed c. 600,CONTE,p. 28,20-30 m,documented,about 1000 places; faced west
+ekk.diameter,agora,assembly building outside diameter,mid-6th onward,CONTE; PERSEUS-EKK,p. 40,62 m,documented,
+ekk.early.rectangle,agora,central rectangle earth-bank phase,mid-6th,CONTE,p. 40,c. 12-14 x 18-20 m,inferred,
+ekk.early.dromoi,agora,entrance passages earth-bank phase,mid-6th,CONTE; PERSEUS-EKK,p. 40,7.50 m wide,documented,
+ekk.early.slope,agora,bank slope earth-bank phase,mid-6th,CONTE,p. 40,c. 4 degrees,inferred,
+ekk.early.wall,agora,retaining wall height earth-bank phase,mid-6th,CONTE,p. 40,2 m,inferred,partly collapsed at the start of the 5th century
+ekk.stone.rectangle,agora,central rectangle stone-seat phase,first half 5th,CONTE,p. 46,12.80 x 19.50 m,documented,PERSEUS-EKK gives 12.80 x 19.05 m
+ekk.stone.dromoi,agora,entrance passages stone-seat phase,first half 5th,CONTE,p. 46,8 m wide,documented,switchable variant
+ekk.stone.slope,agora,bank slope stone-seat phase,first half 5th,CONTE,p. 46,7 degrees,documented,switchable variant
+ekk.stone.wall,agora,retaining wall height stone-seat phase,first half 5th,CONTE,p. 46,3 m,documented,switchable variant
+ekk.capacity,agora,assembly building capacity,mid-6th to early 4th,CONTE,p. 40,7500-8000 people,inferred,
+zeus.agoraios.altar,agora,altar of Zeus Agoraios,second half 6th,CONTE,p. 40,2.55 x 2.88 m,documented,with enclosure wall and inscribed marker
+kerameikos.area,workshops,excavated potters' quarter,mid-6th to early 3rd,CONTE,p. 41,30 x 15-20 m,documented,extent of excavation not of the quarter
+tp.overall,Tavole Palatine,temple overall,c. 530-510,PERSEUS-TP,dimensions,18.46 x 35.69 m,documented,
+tp.stylobate,Tavole Palatine,stylobate,c. 530-510,PERSEUS-TP,dimensions,16.06 x 33.30 m,documented,CONTE p. 43 gives 16.13 x 33.24 m
+tp.columns,Tavole Palatine,exterior columns,c. 530-510,CONTE; PERSEUS-TP,p. 43,6 x 12,documented,15 standing: 10 north and 5 south
+tp.column.lower,Tavole Palatine,column base diameter,c. 530-510,PERSEUS-TP,dimensions,1.06 m,documented,
+tp.column.upper,Tavole Palatine,column top diameter,c. 530-510,PERSEUS-TP,dimensions,0.785 m,documented,
+tp.column.height,Tavole Palatine,column height with capital,c. 530-510,PERSEUS-TP,dimensions,5.21 m,documented,
+tp.interaxial.front,Tavole Palatine,column spacing on fronts,c. 530-510,PERSEUS-TP,dimensions,2.96 m,documented,
+tp.interaxial.flank,Tavole Palatine,column spacing on flanks,c. 530-510,PERSEUS-TP,dimensions,2.90-2.94 m,documented,
+tp.interaxial.flank.measured,Tavole Palatine,column spacing north flank,standing remains,UAV-TP,point cloud,2.93 m,documented,mean over eight shafts; scripts/las_column_spacing.py
+tp.cella.outer,Tavole Palatine,inner building outside,c. 530-510,PERSEUS-TP,dimensions,23.82 x 8.20 m,documented,
+tp.pronaos,Tavole Palatine,porch,c. 530-510,PERSEUS-TP,dimensions,3.45 x 5.67 m,documented,
+tp.naos,Tavole Palatine,main room,c. 530-510,PERSEUS-TP,dimensions,10.30 x 5.67 m,documented,
+tp.adyton,Tavole Palatine,inner room,c. 530-510,PERSEUS-TP,dimensions,4.00 x 5.67 m,documented,site panel draws an open rear porch instead
+tp.altar,Tavole Palatine,altar,older than the temple?,CONTE,pp. 31 and 42,3 x 4 m; c. 26 m east of the east front,documented,now reburied
+tp.temenos.first,Tavole Palatine,first enclosure wall exposed length,6th century; disused soon after 500,QUACMA2,p. 194,c. 17 m,documented,north of the temple; block footing for post-and-mud-brick wall
+tp.axis.bearing,Tavole Palatine,long axis bearing,standing remains,UAV-TP,point cloud,95.6-95.9 deg grid; c. 97 deg true,documented,UTM 33N grid convergence +1.18 deg
+tp.colonnade.spacing,Tavole Palatine,distance between architrave centre-lines,standing remains,UAV-TP,point cloud,14.7 m,documented,stylobate width less one column diameter is 15.0 m
+tp.top.height,Tavole Palatine,top of architrave above surrounding ground,standing remains,UAV-TP,point cloud,6.3 m median; 6.65 m maximum,documented,ground 59.7 m and architrave top 66.0 m ellipsoidal
+tp.centre,Tavole Palatine,centre between colonnades,standing remains,UAV-TP,point cloud,40.416054 N 16.816764 E; UTM 33N 654137.3 E 4475521.5 N,documented,
+templeA.anchor,urban sanctuary,Temple A coordinate,n/a,WIKI-IT,coordinate,40.38398 N 16.82371 E,illustrative,encyclopedia coordinate; refine on an orthophoto
+sanbiagio.krene,chora,basin-shrine base at San Biagio,late 6th-early 5th,CONTE,p. 44,6.5 x 3 m,documented,
+pantanello.paved,chora,east cobbled area at Pantanello,560-510,CONTE,p. 43,12 x 12 m,documented,site buried by flood clay around 500
+chora.farm.spacing,chora,spacing of farms in long-settled sectors,mid-6th,CONTE,p. 41,300-400 m; 7-8 ha each,inferred,after Carter-Prieto 2011
+chora.farms.550,chora,farm sites,c. 550,CONTE,p. 41,64,documented,after Carter-Prieto 2011
+chora.farms.500,chora,farm sites,late 6th-early 5th,CONTE,p. 43,14,documented,after Carter-Prieto 2011
+coast.progradation,landscape,seaward shift of shoreline since 8th-7th century,n/a,GIOIA,p. 122,c. 500 m,inferred,
+harbour.offset,landscape,probable early port distance from present shore,8th-7th century,GIOIA,p. 122,c. 1.5 km,inferred,Santa Pelagina area; other sources place the harbour on the Basento
