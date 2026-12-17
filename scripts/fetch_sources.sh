@@ -54,6 +54,8 @@ get perseus-aa250-temple-c.html                  "https://perseus-aa.github.io/i
 get perseus-aa251-temple-d.html                  "https://perseus-aa.github.io/items/aa_251.html"
 get perseus-aa252-temple-a-apollo.html           "https://perseus-aa.github.io/items/aa_252.html"
 get mendeley-dataset.json                        "https://data.mendeley.com/public-api/datasets/ydpn8xnx24"
+# OpenStreetMap extract of the urban archaeological park (ODbL, (c) OpenStreetMap contributors)
+get osm-park-extract.osm                         "https://api.openstreetmap.org/api/0.6/map?bbox=16.8170,40.3795,16.8320,40.3885"
 
 if command -v pdftotext >/dev/null 2>&1; then
   for f in "$SRC"/*.pdf; do

@@ -8,11 +8,12 @@ A project to build a walkable, historically defensible 3D model of the Greek col
 
 | Document | What it answers |
 |---|---|
-| [docs/metapontion/FINDINGS.md](docs/metapontion/FINDINGS.md) | What stood at c. 500 BCE, how big it was, and which source says so. Includes the 15 places where sources disagree and the list of what is still missing. |
+| [docs/metapontion/FINDINGS.md](docs/metapontion/FINDINGS.md) | What stood at c. 500 BCE, how big it was, and which source says so. Includes the 25 places where sources disagree, with the ones now settled marked, and the list of what is still missing. |
 | [docs/metapontion/RECONSTRUCTION.md](docs/metapontion/RECONSTRUCTION.md) | What can be reconstructed now, area by area, and what blocks the rest. |
-| [docs/metapontion/SOURCES.md](docs/metapontion/SOURCES.md) | The documentation available: 17 open-access items (papers, a thesis, database records, site pages) and one open survey dataset, how much of each was read, reuse terms, and what could not be obtained. |
+| [docs/metapontion/PLAN-REGISTRATION.md](docs/metapontion/PLAN-REGISTRATION.md) | Measurements taken off the published plans: street-grid bearing, building positions in metres and coordinates. |
+| [docs/metapontion/SOURCES.md](docs/metapontion/SOURCES.md) | The documentation available: the standard publication of the site (Mertens 2006, read from a scan that is not redistributed here), 17 open-access items (papers, a thesis, database records, site pages) and one open survey dataset, how much of each was read, reuse terms, and what could not be obtained. |
 | [docs/metapontion/TAVOLE-PALATINE-SURVEY.md](docs/metapontion/TAVOLE-PALATINE-SURVEY.md) | The drone survey of the Temple of Hera at Tavole Palatine: contents, measurements, limits. |
-| [docs/metapontion/measurements.csv](docs/metapontion/measurements.csv) | 72 dimensions, one per row, each with source, page and confidence. |
+| [docs/metapontion/measurements.csv](docs/metapontion/measurements.csv) | 133 dimensions and positions, one per row, each with source, page and confidence. |
 | [METAPONTION-BRIEF.md](METAPONTION-BRIEF.md) | The production brief: objective, source list, asset brief by district, acceptance criteria. |
 
 ## The picture so far
@@ -21,14 +22,15 @@ A project to build a walkable, historically defensible 3D model of the Greek col
 
 **What had not been built yet.** The Ionic Temple D, the theatre, the stoas, the Roman fort, and the full ring of walls all come later and stay out of the default scene.
 
-**The moment.** The decades 510–480 were a crisis. The water table rose, the town flooded, and farm sites in the countryside fell from 64 to 14. The scene is a crowded, waterlogged town in a thinned-out countryside.
+**The moment.** On the reading of the 2011 countryside survey, the decades 510–480 were a crisis: the water table rose, the town flooded, and farm sites fell from 64 to 14. That gives a crowded, waterlogged town in a thinned-out countryside. Mertens (2006) instead describes prosperity until about 450 and puts the crisis after it. The disagreement is recorded, not resolved, so the flooding is a switchable layer.
 
-**What can be built now.** The Tavole Palatine temple can be reconstructed fully: its dimensions are published and there is a drone survey to check them against. The civic centre can be blocked out to plan accuracy. The rest of the city can only be massing, mainly because the standard publication of the site (Mertens 2006) is not open access and has not been read yet.
+**What can be built now.** The Tavole Palatine temple can be reconstructed fully: its dimensions are published, Mertens's elevations give its proportions, and there is a drone survey to check them against. Urban Temple A II can be reconstructed to the level of Mertens's drawings, with heights scaled off them. The assembly building is an earthwork with few unknowns. The rest of the civic centre can be blocked out to plan accuracy, and the housing can only be massing: the blocks visible today are a rebuilding of the late 4th century, and no house plans of c. 500 are known.
 
 ## How far to trust it
 
 - Every number carries its source. Where sources disagree, both values are given and nothing is averaged.
-- Most urban dimensions come from a master's thesis that compiles the primary publications. They are working values until checked against the originals.
+- The urban dimensions were first taken from a master's thesis that compiles the primary publications, and have now been checked against Mertens 2006. That settled four of the logged disagreements outright, narrowed four more, and added seven new ones.
+- Heights for Temple A II and for the Tavole Palatine entablature are scaled off Mertens's reconstruction drawings, not printed figures. They are good to about 5% and are labelled "as drawn".
 - Published figures for the Tavole Palatine temple were checked against the survey point cloud and agree: column spacing on the flank measures 2.93 m, against a published 2.90–2.94 m.
 - No archaeologist has reviewed this yet. The brief requires that before anything is presented as a reconstruction.
 - Nothing is identified as the house, school or tomb of Pythagoras. The tradition that he died at Metapontion is literary; the archaeology does not locate it.
@@ -42,7 +44,7 @@ scripts/fetch_sources.sh     # downloads the open-access sources into Research/s
 scripts/render_figures.sh    # renders the plan pages into Research/figures/
 ```
 
-Both need `curl` and poppler (`pdftotext`, `pdftoppm`). The survey dataset is a manual download; see the survey document. `Research/` and `data/` are ignored by git.
+Both need `curl` and poppler (`pdftotext`, `pdftoppm`). The survey dataset is a manual download; see the survey document. Mertens 2006 is not open access and is not fetched: if a scan is placed in `Research/sources/` under the name given in the source register, `render_figures.sh` also renders its Metapontum drawings, and `scripts/ocr_pdf.sh` makes it searchable. `Research/` and `data/` are ignored by git.
 
 ## Scripts
 
@@ -54,8 +56,12 @@ Both need `curl` and poppler (`pdftotext`, `pdftoppm`). The survey dataset is a 
 | `scripts/las_temple_axes.py` | Fit the two standing colonnades: bearing, length, spacing, heights |
 | `scripts/las_column_spacing.py` | Count the column shafts in each row and measure their spacing |
 | `scripts/html_text.py` | Strip a saved web page to its visible text |
+| `scripts/plan_grid.py` | Rotate a plan image upright and overlay a labelled pixel grid |
+| `scripts/plan_runs.py` | Measure line positions along scan lines of a plan, and fit a circle |
+| `scripts/plan_pca.py` | Measure the orientation and size of a drawn feature |
+| `scripts/ocr_pdf.sh`, `scripts/ocr.swift` | Text-recognise a scanned PDF page by page, keeping the columns apart (German, English, Italian) |
 
-The Python scripts use only the standard library.
+The `las_*` and `html_text` scripts use only the Python standard library. The `plan_*` scripts need Pillow and NumPy. The text recognition needs macOS with the Swift compiler.
 
 ## Credits
 
