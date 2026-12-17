@@ -418,6 +418,7 @@ From memory, not yet checked against the texts: Herodotus 4.15 describes the alt
 | 23 | Monumental chamber tombs at Crucinia | First half of the 6th century `[CONTE]`; c. 530 `[MERTENS]` p. 163 | Possibly two groups of tombs. Does not affect the c. 500 scene. |
 | 24 | Oracle precinct on the agora | Early 5th century `[MERTENS]` p. 154; mid-5th century `[CONTE]` p. 47 | After the snapshot either way. |
 | 25 | Assembly-building seat access | Six radiating stairways `[CONTE]`; three stone ramps on each side `[MERTENS]` p. 335 | The same six, described two ways. Stone phase only. |
+| 26 | Position of Plateia II | 103 m west of Plateia III `[MERTENS]` p. 159; about 118 m on the whole-city plan; a street 131–136 m west of Plateia III on the 560–510 plan | If the 103 m is measured between the facing edges of the two streets, the centres are 120.5 m apart, which agrees with the whole-city plan. The 560–510 plan then draws its street about 10 m too far west, or draws a different lane. Use 120.5 m; off by default. |
 
 **Slips noticed in `[CONTE]`** (reasons to check it against its sources): terrace heights given as "20–25 km"; the Crucinia excavation area as "5, 180 ettari"; San Biagio placed "south-west" and Cozzo Presepe "north-east" of the city, which do not match their positions inland up the river valleys; one Pausanias reference printed two ways.
 
@@ -444,6 +445,8 @@ Ordered by how much each one blocks the build.
 
 | Document | Contents |
 |---|---|
+| [MASTERPLAN.md](MASTERPLAN.md) | The master plan of the civic centre and the 3D blockout built from it |
+| [TEMPLE-A2.md](TEMPLE-A2.md) | Temple A II modelled in detail, with the basis of each part |
 | [RECONSTRUCTION.md](RECONSTRUCTION.md) | What this material is enough to reconstruct, area by area, and what blocks the rest |
 | [PLAN-REGISTRATION.md](PLAN-REGISTRATION.md) | Measurements taken off the two plans in `[CONTE]`: street-grid bearing, building positions in metres and coordinates, and how well the plans hold up |
 | [SOURCES.md](SOURCES.md) | Source register: IDs, citations, links, how much of each was read, reuse terms, and what could not be obtained |

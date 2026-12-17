@@ -1,0 +1,2483 @@
+{
+ "title": "Metapontion, civic centre and city frame",
+ "phase": "c. 500 BCE (working window 510-490)",
+ "generated_by": "scripts/build_masterplan.py; edit the script, not this file",
+ "units": "metres",
+ "frame": {
+  "origin": "centre of Temple A II",
+  "origin_lat": 40.383734,
+  "origin_lon": 16.823596,
+  "x_bearing_deg": 125.0,
+  "y_bearing_deg": 35.0,
+  "handedness": "right, z up",
+  "to_east_north": "east = x sin125 + y sin35; north = x cos125 + y cos35",
+  "accuracy": "bearing good to 1-2 deg; origin good to a few metres"
+ },
+ "status_values": {
+  "documented": "existence, size and place rest on excavation or a published figure",
+  "inferred": "reconstructed by a named source, or measured here off a published plan",
+  "illustrative": "needed for the scene; form or place is assumed"
+ },
+ "layers": {
+  "scene": "in the default c. 500 scene",
+  "switchable": "off by default",
+  "evidence": "shown only in evidence mode",
+  "context": "landscape, for orientation"
+ },
+ "derived": {
+  "plateia_a_centre_y": -54.05,
+  "plateia_iii_centre_x": 136.6,
+  "plateia_iv_centre_x": 399.6,
+  "plateia_b_centre_y": -439.05,
+  "house_strip_depth": 35.0,
+  "house_lane_width": 6.67
+ },
+ "features": [
+  {
+   "id": "plateia_a",
+   "name": "Plateia A",
+   "kind": "street",
+   "geometry": "polygon",
+   "coords": [
+    [
+     -563.4,
+     -63.1
+    ],
+    [
+     429.6,
+     -63.1
+    ],
+    [
+     429.6,
+     -45.0
+    ],
+    [
+     -563.4,
+     -45.0
+    ]
+   ],
+   "status": "inferred",
+   "layer": "scene",
+   "date_bce": "route since c. 600; plan 560-510",
+   "source": "CONTE p. 37; MERTENS p. 157; CONTE fig. 5",
+   "note": "Width 18.10 m from the text; drawn 14.2 m. North edge set on the sanctuary's south wall. As a built street it is attested only from the 4th century. Runs on east to the shore.",
+   "width": 18.1,
+   "position_error_m": 3
+  },
+  {
+   "id": "plateia_iii",
+   "name": "Plateia III",
+   "kind": "street",
+   "geometry": "polygon",
+   "coords": [
+    [
+     125.6,
+     -446.65
+    ],
+    [
+     147.6,
+     -446.65
+    ],
+    [
+     147.6,
+     112.0
+    ],
+    [
+     125.6,
+     112.0
+    ]
+   ],
+   "status": "documented",
+   "layer": "scene",
+   "date_bce": "560-510",
+   "source": "CONTE p. 37; MERTENS pp. 159, 212; CONTE fig. 5",
+   "note": "West edge is the line between sanctuary and agora. Northern end not known.",
+   "width": 22.0,
+   "position_error_m": 2
+  },
+  {
+   "id": "plateia_iv",
+   "name": "Plateia IV",
+   "kind": "street",
+   "geometry": "polygon",
+   "coords": [
+    [
+     393.1,
+     -446.65
+    ],
+    [
+     406.1,
+     -446.65
+    ],
+    [
+     406.1,
+     112.0
+    ],
+    [
+     393.1,
+     112.0
+    ]
+   ],
+   "status": "documented",
+   "layer": "scene",
+   "date_bce": "second half of 6th c.",
+   "source": "MERTENS p. 159",
+   "note": "c. 263 m east of Plateia III, taken centre to centre. East edge of the agora.",
+   "width": 13.0,
+   "position_error_m": 10
+  },
+  {
+   "id": "plateia_b",
+   "name": "Plateia B",
+   "kind": "street",
+   "geometry": "polygon",
+   "coords": [
+    [
+     -563.4,
+     -446.65
+    ],
+    [
+     429.6,
+     -446.65
+    ],
+    [
+     429.6,
+     -431.45
+    ],
+    [
+     -563.4,
+     -431.45
+    ]
+   ],
+   "status": "documented",
+   "layer": "scene",
+   "date_bce": "from mid-6th c.",
+   "source": "MERTENS p. 160",
+   "note": "c. 385 m south of Plateia A, taken centre to centre.",
+   "width": 15.2,
+   "position_error_m": 10
+  },
+  {
+   "id": "plateia_ii",
+   "name": "Plateia II",
+   "kind": "street",
+   "geometry": "polygon",
+   "coords": [
+    [
+     9.6,
+     -446.65
+    ],
+    [
+     22.6,
+     -446.65
+    ],
+    [
+     22.6,
+     -63.1
+    ],
+    [
+     9.6,
+     -63.1
+    ]
+   ],
+   "status": "inferred",
+   "layer": "switchable",
+   "date_bce": "4th c. levels only; Archaic origin possible",
+   "source": "MERTENS p. 159; CONTE figs. 4, 5",
+   "note": "103 m west of Plateia III, taken between facing edges. The 560-510 plan draws a street about 10 m further west. Cuts the house strips when switched on.",
+   "width": 13.0,
+   "position_error_m": 12
+  },
+  {
+   "id": "plateia_i",
+   "name": "Plateia I",
+   "kind": "street",
+   "geometry": "polygon",
+   "coords": [
+    [
+     -373.9,
+     -446.65
+    ],
+    [
+     -360.9,
+     -446.65
+    ],
+    [
+     -360.9,
+     -63.1
+    ],
+    [
+     -373.9,
+     -63.1
+    ]
+   ],
+   "status": "inferred",
+   "layer": "switchable",
+   "date_bce": "4th c. levels only; Archaic origin possible",
+   "source": "MERTENS p. 159; CONTE fig. 4",
+   "note": "Placed as far west of II as IV is east of it (c. 400 m rule). The whole-city plan draws it about 25 m further east.",
+   "width": 13.0,
+   "position_error_m": 30
+  },
+  {
+   "id": "strip_west_1",
+   "name": "House strip west 1",
+   "kind": "block",
+   "geometry": "polygon",
+   "coords": [
+    [
+     -360.9,
+     -98.1
+    ],
+    [
+     125.6,
+     -98.1
+    ],
+    [
+     125.6,
+     -63.1
+    ],
+    [
+     -360.9,
+     -63.1
+    ]
+   ],
+   "status": "illustrative",
+   "layer": "scene",
+   "date_bce": "strip module probably Archaic; built up slowly",
+   "source": "MERTENS p. 160; CONTE pp. 22, 49",
+   "note": "35 m strips with lanes between. What is visible on site is the late 4th-century rebuilding; the Archaic subdivision is unknown. Lots, not solid building.",
+   "position_error_m": 15
+  },
+  {
+   "id": "strip_west_2",
+   "name": "House strip west 2",
+   "kind": "block",
+   "geometry": "polygon",
+   "coords": [
+    [
+     -360.9,
+     -139.77
+    ],
+    [
+     125.6,
+     -139.77
+    ],
+    [
+     125.6,
+     -104.77
+    ],
+    [
+     -360.9,
+     -104.77
+    ]
+   ],
+   "status": "illustrative",
+   "layer": "scene",
+   "date_bce": "strip module probably Archaic; built up slowly",
+   "source": "MERTENS p. 160; CONTE pp. 22, 49",
+   "note": "35 m strips with lanes between. What is visible on site is the late 4th-century rebuilding; the Archaic subdivision is unknown. Lots, not solid building.",
+   "position_error_m": 15
+  },
+  {
+   "id": "strip_west_3",
+   "name": "House strip west 3",
+   "kind": "block",
+   "geometry": "polygon",
+   "coords": [
+    [
+     -360.9,
+     -181.44
+    ],
+    [
+     125.6,
+     -181.44
+    ],
+    [
+     125.6,
+     -146.44
+    ],
+    [
+     -360.9,
+     -146.44
+    ]
+   ],
+   "status": "illustrative",
+   "layer": "scene",
+   "date_bce": "strip module probably Archaic; built up slowly",
+   "source": "MERTENS p. 160; CONTE pp. 22, 49",
+   "note": "35 m strips with lanes between. What is visible on site is the late 4th-century rebuilding; the Archaic subdivision is unknown. Lots, not solid building.",
+   "position_error_m": 15
+  },
+  {
+   "id": "strip_west_4",
+   "name": "House strip west 4",
+   "kind": "block",
+   "geometry": "polygon",
+   "coords": [
+    [
+     -360.9,
+     -223.11
+    ],
+    [
+     125.6,
+     -223.11
+    ],
+    [
+     125.6,
+     -188.11
+    ],
+    [
+     -360.9,
+     -188.11
+    ]
+   ],
+   "status": "illustrative",
+   "layer": "scene",
+   "date_bce": "strip module probably Archaic; built up slowly",
+   "source": "MERTENS p. 160; CONTE pp. 22, 49",
+   "note": "35 m strips with lanes between. What is visible on site is the late 4th-century rebuilding; the Archaic subdivision is unknown. Lots, not solid building.",
+   "position_error_m": 15
+  },
+  {
+   "id": "strip_west_5",
+   "name": "House strip west 5",
+   "kind": "block",
+   "geometry": "polygon",
+   "coords": [
+    [
+     -360.9,
+     -264.77
+    ],
+    [
+     125.6,
+     -264.77
+    ],
+    [
+     125.6,
+     -229.77
+    ],
+    [
+     -360.9,
+     -229.77
+    ]
+   ],
+   "status": "illustrative",
+   "layer": "scene",
+   "date_bce": "strip module probably Archaic; built up slowly",
+   "source": "MERTENS p. 160; CONTE pp. 22, 49",
+   "note": "35 m strips with lanes between. What is visible on site is the late 4th-century rebuilding; the Archaic subdivision is unknown. Lots, not solid building.",
+   "position_error_m": 15
+  },
+  {
+   "id": "strip_west_6",
+   "name": "House strip west 6",
+   "kind": "block",
+   "geometry": "polygon",
+   "coords": [
+    [
+     -360.9,
+     -306.44
+    ],
+    [
+     125.6,
+     -306.44
+    ],
+    [
+     125.6,
+     -271.44
+    ],
+    [
+     -360.9,
+     -271.44
+    ]
+   ],
+   "status": "illustrative",
+   "layer": "scene",
+   "date_bce": "strip module probably Archaic; built up slowly",
+   "source": "MERTENS p. 160; CONTE pp. 22, 49",
+   "note": "35 m strips with lanes between. What is visible on site is the late 4th-century rebuilding; the Archaic subdivision is unknown. Lots, not solid building.",
+   "position_error_m": 15
+  },
+  {
+   "id": "strip_west_7",
+   "name": "House strip west 7",
+   "kind": "block",
+   "geometry": "polygon",
+   "coords": [
+    [
+     -360.9,
+     -348.11
+    ],
+    [
+     125.6,
+     -348.11
+    ],
+    [
+     125.6,
+     -313.11
+    ],
+    [
+     -360.9,
+     -313.11
+    ]
+   ],
+   "status": "illustrative",
+   "layer": "scene",
+   "date_bce": "strip module probably Archaic; built up slowly",
+   "source": "MERTENS p. 160; CONTE pp. 22, 49",
+   "note": "35 m strips with lanes between. What is visible on site is the late 4th-century rebuilding; the Archaic subdivision is unknown. Lots, not solid building.",
+   "position_error_m": 15
+  },
+  {
+   "id": "strip_west_8",
+   "name": "House strip west 8",
+   "kind": "block",
+   "geometry": "polygon",
+   "coords": [
+    [
+     -360.9,
+     -389.78
+    ],
+    [
+     125.6,
+     -389.78
+    ],
+    [
+     125.6,
+     -354.78
+    ],
+    [
+     -360.9,
+     -354.78
+    ]
+   ],
+   "status": "illustrative",
+   "layer": "scene",
+   "date_bce": "strip module probably Archaic; built up slowly",
+   "source": "MERTENS p. 160; CONTE pp. 22, 49",
+   "note": "35 m strips with lanes between. What is visible on site is the late 4th-century rebuilding; the Archaic subdivision is unknown. Lots, not solid building.",
+   "position_error_m": 15
+  },
+  {
+   "id": "strip_west_9",
+   "name": "House strip west 9",
+   "kind": "block",
+   "geometry": "polygon",
+   "coords": [
+    [
+     -360.9,
+     -431.45
+    ],
+    [
+     125.6,
+     -431.45
+    ],
+    [
+     125.6,
+     -396.45
+    ],
+    [
+     -360.9,
+     -396.45
+    ]
+   ],
+   "status": "illustrative",
+   "layer": "scene",
+   "date_bce": "strip module probably Archaic; built up slowly",
+   "source": "MERTENS p. 160; CONTE pp. 22, 49",
+   "note": "35 m strips with lanes between. What is visible on site is the late 4th-century rebuilding; the Archaic subdivision is unknown. Lots, not solid building.",
+   "position_error_m": 15
+  },
+  {
+   "id": "strip_east_1",
+   "name": "House strip east 1",
+   "kind": "block",
+   "geometry": "polygon",
+   "coords": [
+    [
+     147.6,
+     -98.1
+    ],
+    [
+     393.1,
+     -98.1
+    ],
+    [
+     393.1,
+     -63.1
+    ],
+    [
+     147.6,
+     -63.1
+    ]
+   ],
+   "status": "illustrative",
+   "layer": "scene",
+   "date_bce": "strip module probably Archaic; built up slowly",
+   "source": "MERTENS p. 160; CONTE pp. 22, 49",
+   "note": "35 m strips with lanes between. What is visible on site is the late 4th-century rebuilding; the Archaic subdivision is unknown. Lots, not solid building.",
+   "position_error_m": 15
+  },
+  {
+   "id": "strip_east_2",
+   "name": "House strip east 2",
+   "kind": "block",
+   "geometry": "polygon",
+   "coords": [
+    [
+     147.6,
+     -139.77
+    ],
+    [
+     393.1,
+     -139.77
+    ],
+    [
+     393.1,
+     -104.77
+    ],
+    [
+     147.6,
+     -104.77
+    ]
+   ],
+   "status": "illustrative",
+   "layer": "scene",
+   "date_bce": "strip module probably Archaic; built up slowly",
+   "source": "MERTENS p. 160; CONTE pp. 22, 49",
+   "note": "35 m strips with lanes between. What is visible on site is the late 4th-century rebuilding; the Archaic subdivision is unknown. Lots, not solid building.",
+   "position_error_m": 15
+  },
+  {
+   "id": "strip_east_3",
+   "name": "House strip east 3",
+   "kind": "block",
+   "geometry": "polygon",
+   "coords": [
+    [
+     147.6,
+     -181.44
+    ],
+    [
+     393.1,
+     -181.44
+    ],
+    [
+     393.1,
+     -146.44
+    ],
+    [
+     147.6,
+     -146.44
+    ]
+   ],
+   "status": "illustrative",
+   "layer": "scene",
+   "date_bce": "strip module probably Archaic; built up slowly",
+   "source": "MERTENS p. 160; CONTE pp. 22, 49",
+   "note": "35 m strips with lanes between. What is visible on site is the late 4th-century rebuilding; the Archaic subdivision is unknown. Lots, not solid building.",
+   "position_error_m": 15
+  },
+  {
+   "id": "strip_east_4",
+   "name": "House strip east 4",
+   "kind": "block",
+   "geometry": "polygon",
+   "coords": [
+    [
+     147.6,
+     -223.11
+    ],
+    [
+     393.1,
+     -223.11
+    ],
+    [
+     393.1,
+     -188.11
+    ],
+    [
+     147.6,
+     -188.11
+    ]
+   ],
+   "status": "illustrative",
+   "layer": "scene",
+   "date_bce": "strip module probably Archaic; built up slowly",
+   "source": "MERTENS p. 160; CONTE pp. 22, 49",
+   "note": "35 m strips with lanes between. What is visible on site is the late 4th-century rebuilding; the Archaic subdivision is unknown. Lots, not solid building.",
+   "position_error_m": 15
+  },
+  {
+   "id": "strip_east_5",
+   "name": "House strip east 5",
+   "kind": "block",
+   "geometry": "polygon",
+   "coords": [
+    [
+     147.6,
+     -264.77
+    ],
+    [
+     393.1,
+     -264.77
+    ],
+    [
+     393.1,
+     -229.77
+    ],
+    [
+     147.6,
+     -229.77
+    ]
+   ],
+   "status": "illustrative",
+   "layer": "scene",
+   "date_bce": "strip module probably Archaic; built up slowly",
+   "source": "MERTENS p. 160; CONTE pp. 22, 49",
+   "note": "35 m strips with lanes between. What is visible on site is the late 4th-century rebuilding; the Archaic subdivision is unknown. Lots, not solid building.",
+   "position_error_m": 15
+  },
+  {
+   "id": "strip_east_6",
+   "name": "House strip east 6",
+   "kind": "block",
+   "geometry": "polygon",
+   "coords": [
+    [
+     147.6,
+     -306.44
+    ],
+    [
+     393.1,
+     -306.44
+    ],
+    [
+     393.1,
+     -271.44
+    ],
+    [
+     147.6,
+     -271.44
+    ]
+   ],
+   "status": "illustrative",
+   "layer": "scene",
+   "date_bce": "strip module probably Archaic; built up slowly",
+   "source": "MERTENS p. 160; CONTE pp. 22, 49",
+   "note": "35 m strips with lanes between. What is visible on site is the late 4th-century rebuilding; the Archaic subdivision is unknown. Lots, not solid building.",
+   "position_error_m": 15
+  },
+  {
+   "id": "strip_east_7",
+   "name": "House strip east 7",
+   "kind": "block",
+   "geometry": "polygon",
+   "coords": [
+    [
+     147.6,
+     -348.11
+    ],
+    [
+     393.1,
+     -348.11
+    ],
+    [
+     393.1,
+     -313.11
+    ],
+    [
+     147.6,
+     -313.11
+    ]
+   ],
+   "status": "illustrative",
+   "layer": "scene",
+   "date_bce": "strip module probably Archaic; built up slowly",
+   "source": "MERTENS p. 160; CONTE pp. 22, 49",
+   "note": "35 m strips with lanes between. What is visible on site is the late 4th-century rebuilding; the Archaic subdivision is unknown. Lots, not solid building.",
+   "position_error_m": 15
+  },
+  {
+   "id": "strip_east_8",
+   "name": "House strip east 8",
+   "kind": "block",
+   "geometry": "polygon",
+   "coords": [
+    [
+     147.6,
+     -389.78
+    ],
+    [
+     393.1,
+     -389.78
+    ],
+    [
+     393.1,
+     -354.78
+    ],
+    [
+     147.6,
+     -354.78
+    ]
+   ],
+   "status": "illustrative",
+   "layer": "scene",
+   "date_bce": "strip module probably Archaic; built up slowly",
+   "source": "MERTENS p. 160; CONTE pp. 22, 49",
+   "note": "35 m strips with lanes between. What is visible on site is the late 4th-century rebuilding; the Archaic subdivision is unknown. Lots, not solid building.",
+   "position_error_m": 15
+  },
+  {
+   "id": "strip_east_9",
+   "name": "House strip east 9",
+   "kind": "block",
+   "geometry": "polygon",
+   "coords": [
+    [
+     147.6,
+     -431.45
+    ],
+    [
+     393.1,
+     -431.45
+    ],
+    [
+     393.1,
+     -396.45
+    ],
+    [
+     147.6,
+     -396.45
+    ]
+   ],
+   "status": "illustrative",
+   "layer": "scene",
+   "date_bce": "strip module probably Archaic; built up slowly",
+   "source": "MERTENS p. 160; CONTE pp. 22, 49",
+   "note": "35 m strips with lanes between. What is visible on site is the late 4th-century rebuilding; the Archaic subdivision is unknown. Lots, not solid building.",
+   "position_error_m": 15
+  },
+  {
+   "id": "temple_a2",
+   "name": "Temple A II",
+   "kind": "temple",
+   "geometry": "polygon",
+   "coords": [
+    [
+     -24.91,
+     -10.28
+    ],
+    [
+     24.91,
+     -10.28
+    ],
+    [
+     24.91,
+     10.28
+    ],
+    [
+     -24.91,
+     10.28
+    ]
+   ],
+   "status": "documented",
+   "layer": "scene",
+   "date_bce": "from c. 540",
+   "source": "MERTENS p. 151; CONTE p. 39; OSM",
+   "note": "Stylobate 20.55 x 49.82 m. Front faces +x. Bearing from the mapped outline (125.0).",
+   "center": [
+    0,
+    0
+   ],
+   "size": [
+    49.82,
+    20.55
+   ],
+   "bearing": 125.0,
+   "position_error_m": 3,
+   "detail": "temple_a2"
+  },
+  {
+   "id": "temple_a2_foundations",
+   "name": "Temple A II, foundations",
+   "kind": "foundation",
+   "geometry": "polygon",
+   "coords": [
+    [
+     -26.25,
+     -11.35
+    ],
+    [
+     26.25,
+     -11.35
+    ],
+    [
+     26.25,
+     11.35
+    ],
+    [
+     -26.25,
+     11.35
+    ]
+   ],
+   "status": "documented",
+   "layer": "scene",
+   "date_bce": "from c. 540",
+   "source": "PERSEUS-A",
+   "note": "52.50 x 22.60-22.80 m overall.",
+   "center": [
+    0,
+    0
+   ],
+   "size": [
+    52.5,
+    22.7
+   ],
+   "bearing": 125.0,
+   "position_error_m": 3
+  },
+  {
+   "id": "temple_b2",
+   "name": "Temple B II",
+   "kind": "temple",
+   "geometry": "polygon",
+   "coords": [
+    [
+     -17.5,
+     18.77
+    ],
+    [
+     24.1,
+     18.77
+    ],
+    [
+     24.1,
+     38.62
+    ],
+    [
+     -17.5,
+     38.62
+    ]
+   ],
+   "status": "documented",
+   "layer": "scene",
+   "date_bce": "from c. 530",
+   "source": "MERTENS pp. 151-152; CONTE p. 38, fig. 5; OSM",
+   "note": "Foundations 19.85 x 41.60 m (no stylobate size is printed). Position off the 560-510 plan; agrees with the mapped outline to 1.3 m.",
+   "center": [
+    3.3,
+    28.7
+   ],
+   "size": [
+    41.6,
+    19.85
+   ],
+   "bearing": 125.0,
+   "position_error_m": 2,
+   "detail": "temple_b2"
+  },
+  {
+   "id": "temple_c1",
+   "name": "Temple C I",
+   "kind": "temple",
+   "geometry": "polygon",
+   "coords": [
+    [
+     -11.64,
+     -31.52
+    ],
+    [
+     -2.39,
+     -30.54
+    ],
+    [
+     -3.16,
+     -23.28
+    ],
+    [
+     -12.41,
+     -24.26
+    ]
+   ],
+   "status": "documented",
+   "layer": "scene",
+   "date_bce": "580-570",
+   "source": "CONTE p. 32, fig. 5; MERTENS pp. 92-93",
+   "note": "One-room oikos, 9.30 x 7.30 m (PERSEUS-C: 9.30 x 6.40 m). Faces about 119 deg as drawn.",
+   "center": [
+    -7.4,
+    -27.4
+   ],
+   "size": [
+    9.3,
+    7.3
+   ],
+   "bearing": 119.0,
+   "position_error_m": 2,
+   "detail": "temple_c1"
+  },
+  {
+   "id": "temple_c1_altar",
+   "name": "Altar of C I",
+   "kind": "altar",
+   "geometry": "polygon",
+   "coords": [
+    [
+     9.9,
+     -26.59
+    ],
+    [
+     12.88,
+     -26.28
+    ],
+    [
+     12.3,
+     -20.81
+    ],
+    [
+     9.32,
+     -21.12
+    ]
+   ],
+   "status": "inferred",
+   "layer": "scene",
+   "date_bce": "with C I",
+   "source": "CONTE fig. 5; MERTENS pp. 92-93, 157",
+   "note": "Unlabelled rectangle on the plan, about 3 x 5.5 m as drawn. Mertens describes a small cube-shaped altar on the axis of C I.",
+   "center": [
+    11.1,
+    -23.7
+   ],
+   "size": [
+    3.0,
+    5.5
+   ],
+   "bearing": 119.0,
+   "position_error_m": 2
+  },
+  {
+   "id": "altar_a",
+   "name": "Altar of Temple A",
+   "kind": "altar",
+   "geometry": "polygon",
+   "coords": [
+    [
+     60.51,
+     -10.02
+    ],
+    [
+     65.17,
+     -9.11
+    ],
+    [
+     61.29,
+     10.82
+    ],
+    [
+     56.63,
+     9.91
+    ]
+   ],
+   "status": "documented",
+   "layer": "scene",
+   "date_bce": "with A II",
+   "source": "MERTENS p. 155; CONTE p. 39 n. 191, fig. 5",
+   "note": "4.75 x 20.30 m at the stepped base. Faces about 114 deg, so it is skewed 11 deg to its temple.",
+   "center": [
+    60.9,
+    0.4
+   ],
+   "size": [
+    4.75,
+    20.3
+   ],
+   "bearing": 114.0,
+   "position_error_m": 2,
+   "detail": "altar_a"
+  },
+  {
+   "id": "altar_b",
+   "name": "Altar of Temple B",
+   "kind": "altar",
+   "geometry": "polygon",
+   "coords": [
+    [
+     55.64,
+     21.12
+    ],
+    [
+     60.28,
+     22.11
+    ],
+    [
+     56.16,
+     41.48
+    ],
+    [
+     51.52,
+     40.49
+    ]
+   ],
+   "status": "inferred",
+   "layer": "scene",
+   "date_bce": "with B II",
+   "source": "CONTE fig. 5; MERTENS pp. 153, 155",
+   "note": "Known only from a robbing trench. Length 19.8 m as drawn; depth assumed equal to the altar of A.",
+   "center": [
+    55.9,
+    31.3
+   ],
+   "size": [
+    4.75,
+    19.8
+   ],
+   "bearing": 113.0,
+   "position_error_m": 2
+  },
+  {
+   "id": "temple_a1_trenches",
+   "name": "Temple A I, foundation trenches",
+   "kind": "ghost",
+   "geometry": "polygon",
+   "coords": [
+    [
+     -16.1,
+     -18.58
+    ],
+    [
+     30.12,
+     -14.53
+    ],
+    [
+     28.1,
+     8.58
+    ],
+    [
+     -18.12,
+     4.53
+    ]
+   ],
+   "status": "inferred",
+   "layer": "evidence",
+   "date_bce": "c. 570/560-540",
+   "source": "MERTENS p. 136; CONTE fig. 5",
+   "note": "c. 23.20 x 46.40 m. Abandoned and built over by A II; not visible at c. 500. Position and bearing read by eye from the dashed outline.",
+   "center": [
+    6.0,
+    -5.0
+   ],
+   "size": [
+    46.4,
+    23.2
+   ],
+   "bearing": 120.0,
+   "position_error_m": 4
+  },
+  {
+   "id": "temenos_west",
+   "name": "Sanctuary wall, west side",
+   "kind": "wall",
+   "geometry": "line",
+   "coords": [
+    [
+     -35.6,
+     37.1
+    ],
+    [
+     -31.4,
+     -44.8
+    ]
+   ],
+   "status": "documented",
+   "layer": "scene",
+   "date_bce": "first wall 560-510",
+   "source": "CONTE pp. 37, 45, fig. 5",
+   "note": "As drawn, about 3 deg off the street grid.",
+   "position_error_m": 2
+  },
+  {
+   "id": "temenos_west_north",
+   "name": "Sanctuary wall, west side, northern stretch",
+   "kind": "wall",
+   "geometry": "line",
+   "coords": [
+    [
+     -36.9,
+     60.7
+    ],
+    [
+     -35.6,
+     37.1
+    ]
+   ],
+   "status": "inferred",
+   "layer": "scene",
+   "date_bce": "first wall 560-510",
+   "source": "CONTE fig. 5",
+   "note": "Drawn dotted on the plan.",
+   "position_error_m": 2
+  },
+  {
+   "id": "temenos_south",
+   "name": "Sanctuary wall, south side",
+   "kind": "wall",
+   "geometry": "line",
+   "coords": [
+    [
+     -31.4,
+     -44.8
+    ],
+    [
+     4.8,
+     -44.8
+    ]
+   ],
+   "status": "documented",
+   "layer": "scene",
+   "date_bce": "first wall 560-510",
+   "source": "CONTE pp. 37, 45, fig. 5",
+   "note": "",
+   "position_error_m": 2
+  },
+  {
+   "id": "temenos_south_east",
+   "name": "Sanctuary wall, south side, continuation",
+   "kind": "wall",
+   "geometry": "line",
+   "coords": [
+    [
+     4.8,
+     -44.8
+    ],
+    [
+     33.6,
+     -44.8
+    ],
+    [
+     125.6,
+     -45.0
+    ]
+   ],
+   "status": "inferred",
+   "layer": "scene",
+   "date_bce": "first wall 560-510",
+   "source": "CONTE fig. 5",
+   "note": "Drawn dotted for 29 m, then not drawn. Carried on here to Plateia III along the street edge.",
+   "position_error_m": 3
+  },
+  {
+   "id": "sanctuary_east_line",
+   "name": "Boundary between sanctuary and agora",
+   "kind": "boundary",
+   "geometry": "line",
+   "coords": [
+    [
+     125.6,
+     -45.0
+    ],
+    [
+     125.6,
+     112.0
+    ]
+   ],
+   "status": "inferred",
+   "layer": "scene",
+   "date_bce": "560-510",
+   "source": "MERTENS p. 212",
+   "note": "The west edge of Plateia III. The row of boundary stones is 4th century; no wall is recorded here.",
+   "position_error_m": 2
+  },
+  {
+   "id": "great_drain",
+   "name": "Great drain west of the sanctuary",
+   "kind": "drain",
+   "geometry": "line",
+   "coords": [
+    [
+     -41.9,
+     60.7
+    ],
+    [
+     -36.4,
+     -45.0
+    ]
+   ],
+   "status": "illustrative",
+   "layer": "scene",
+   "date_bce": "dug from mid-6th c.; stone-lined early 5th",
+   "source": "CONTE p. 43",
+   "note": "Existence documented; its line has not been measured. Drawn 5 m outside the west wall as an open earth channel.",
+   "width": 2.0,
+   "position_error_m": 10
+  },
+  {
+   "id": "argoi_lithoi_west",
+   "name": "Rough votive stones, behind Temple B",
+   "kind": "votive_zone",
+   "geometry": "polygon",
+   "coords": [
+    [
+     -21.4,
+     27.5
+    ],
+    [
+     -21.64,
+     29.31
+    ],
+    [
+     -22.34,
+     31.0
+    ],
+    [
+     -23.45,
+     32.45
+    ],
+    [
+     -24.9,
+     33.56
+    ],
+    [
+     -26.59,
+     34.26
+    ],
+    [
+     -28.4,
+     34.5
+    ],
+    [
+     -30.21,
+     34.26
+    ],
+    [
+     -31.9,
+     33.56
+    ],
+    [
+     -33.35,
+     32.45
+    ],
+    [
+     -34.46,
+     31.0
+    ],
+    [
+     -35.16,
+     29.31
+    ],
+    [
+     -35.4,
+     27.5
+    ],
+    [
+     -35.16,
+     25.69
+    ],
+    [
+     -34.46,
+     24.0
+    ],
+    [
+     -33.35,
+     22.55
+    ],
+    [
+     -31.9,
+     21.44
+    ],
+    [
+     -30.21,
+     20.74
+    ],
+    [
+     -28.4,
+     20.5
+    ],
+    [
+     -26.59,
+     20.74
+    ],
+    [
+     -24.9,
+     21.44
+    ],
+    [
+     -23.45,
+     22.55
+    ],
+    [
+     -22.34,
+     24.0
+    ],
+    [
+     -21.64,
+     25.69
+    ]
+   ],
+   "status": "illustrative",
+   "layer": "scene",
+   "date_bce": "from the foundation onward",
+   "source": "CONTE p. 27, fig. 5; MERTENS pp. 47, 153-154",
+   "note": "Marked by a star on the plan. The extent of the zone is a guess.",
+   "center": [
+    -28.4,
+    27.5
+   ],
+   "radius": 7.0,
+   "position_error_m": 5
+  },
+  {
+   "id": "argoi_lithoi_east",
+   "name": "Rough votive stones, in front of Temple B",
+   "kind": "votive_zone",
+   "geometry": "polygon",
+   "coords": [
+    [
+     73.1,
+     30.8
+    ],
+    [
+     72.86,
+     32.61
+    ],
+    [
+     72.16,
+     34.3
+    ],
+    [
+     71.05,
+     35.75
+    ],
+    [
+     69.6,
+     36.86
+    ],
+    [
+     67.91,
+     37.56
+    ],
+    [
+     66.1,
+     37.8
+    ],
+    [
+     64.29,
+     37.56
+    ],
+    [
+     62.6,
+     36.86
+    ],
+    [
+     61.15,
+     35.75
+    ],
+    [
+     60.04,
+     34.3
+    ],
+    [
+     59.34,
+     32.61
+    ],
+    [
+     59.1,
+     30.8
+    ],
+    [
+     59.34,
+     28.99
+    ],
+    [
+     60.04,
+     27.3
+    ],
+    [
+     61.15,
+     25.85
+    ],
+    [
+     62.6,
+     24.74
+    ],
+    [
+     64.29,
+     24.04
+    ],
+    [
+     66.1,
+     23.8
+    ],
+    [
+     67.91,
+     24.04
+    ],
+    [
+     69.6,
+     24.74
+    ],
+    [
+     71.05,
+     25.85
+    ],
+    [
+     72.16,
+     27.3
+    ],
+    [
+     72.86,
+     28.99
+    ]
+   ],
+   "status": "illustrative",
+   "layer": "scene",
+   "date_bce": "from the foundation onward",
+   "source": "CONTE p. 27, fig. 5; MERTENS pp. 47, 153-154",
+   "note": "Marked by a star on the plan. The extent of the zone is a guess.",
+   "center": [
+    66.1,
+    30.8
+   ],
+   "radius": 7.0,
+   "position_error_m": 5
+  },
+  {
+   "id": "argoi_lithoi_between",
+   "name": "Rough votive stones, between A and B",
+   "kind": "votive_zone",
+   "geometry": "polygon",
+   "coords": [
+    [
+     3.5,
+     15.0
+    ],
+    [
+     3.38,
+     15.91
+    ],
+    [
+     3.03,
+     16.75
+    ],
+    [
+     2.47,
+     17.47
+    ],
+    [
+     1.75,
+     18.03
+    ],
+    [
+     0.91,
+     18.38
+    ],
+    [
+     0.0,
+     18.5
+    ],
+    [
+     -0.91,
+     18.38
+    ],
+    [
+     -1.75,
+     18.03
+    ],
+    [
+     -2.47,
+     17.47
+    ],
+    [
+     -3.03,
+     16.75
+    ],
+    [
+     -3.38,
+     15.91
+    ],
+    [
+     -3.5,
+     15.0
+    ],
+    [
+     -3.38,
+     14.09
+    ],
+    [
+     -3.03,
+     13.25
+    ],
+    [
+     -2.47,
+     12.53
+    ],
+    [
+     -1.75,
+     11.97
+    ],
+    [
+     -0.91,
+     11.62
+    ],
+    [
+     -0.0,
+     11.5
+    ],
+    [
+     0.91,
+     11.62
+    ],
+    [
+     1.75,
+     11.97
+    ],
+    [
+     2.47,
+     12.53
+    ],
+    [
+     3.03,
+     13.25
+    ],
+    [
+     3.38,
+     14.09
+    ]
+   ],
+   "status": "illustrative",
+   "layer": "scene",
+   "date_bce": "from the foundation onward",
+   "source": "CONTE p. 27, fig. 5; MERTENS pp. 47, 153-154",
+   "note": "From the text only: 'mostly between and beside A and B'. The extent of the zone is a guess.",
+   "center": [
+    0.0,
+    15.0
+   ],
+   "radius": 3.5,
+   "position_error_m": 5
+  },
+  {
+   "id": "ekklesiasterion",
+   "name": "Assembly building (ekklesiasterion), earth-bank phase",
+   "kind": "assembly",
+   "geometry": "polygon",
+   "coords": [
+    [
+     224.5,
+     100.3
+    ],
+    [
+     224.38,
+     103.0
+    ],
+    [
+     224.03,
+     105.68
+    ],
+    [
+     223.44,
+     108.32
+    ],
+    [
+     222.63,
+     110.9
+    ],
+    [
+     221.6,
+     113.4
+    ],
+    [
+     220.35,
+     115.8
+    ],
+    [
+     218.89,
+     118.08
+    ],
+    [
+     217.25,
+     120.23
+    ],
+    [
+     215.42,
+     122.22
+    ],
+    [
+     213.43,
+     124.05
+    ],
+    [
+     211.28,
+     125.69
+    ],
+    [
+     209.0,
+     127.15
+    ],
+    [
+     206.6,
+     128.4
+    ],
+    [
+     204.1,
+     129.43
+    ],
+    [
+     201.52,
+     130.24
+    ],
+    [
+     198.88,
+     130.83
+    ],
+    [
+     196.2,
+     131.18
+    ],
+    [
+     193.5,
+     131.3
+    ],
+    [
+     190.8,
+     131.18
+    ],
+    [
+     188.12,
+     130.83
+    ],
+    [
+     185.48,
+     130.24
+    ],
+    [
+     182.9,
+     129.43
+    ],
+    [
+     180.4,
+     128.4
+    ],
+    [
+     178.0,
+     127.15
+    ],
+    [
+     175.72,
+     125.69
+    ],
+    [
+     173.57,
+     124.05
+    ],
+    [
+     171.58,
+     122.22
+    ],
+    [
+     169.75,
+     120.23
+    ],
+    [
+     168.11,
+     118.08
+    ],
+    [
+     166.65,
+     115.8
+    ],
+    [
+     165.4,
+     113.4
+    ],
+    [
+     164.37,
+     110.9
+    ],
+    [
+     163.56,
+     108.32
+    ],
+    [
+     162.97,
+     105.68
+    ],
+    [
+     162.62,
+     103.0
+    ],
+    [
+     162.5,
+     100.3
+    ],
+    [
+     162.62,
+     97.6
+    ],
+    [
+     162.97,
+     94.92
+    ],
+    [
+     163.56,
+     92.28
+    ],
+    [
+     164.37,
+     89.7
+    ],
+    [
+     165.4,
+     87.2
+    ],
+    [
+     166.65,
+     84.8
+    ],
+    [
+     168.11,
+     82.52
+    ],
+    [
+     169.75,
+     80.37
+    ],
+    [
+     171.58,
+     78.38
+    ],
+    [
+     173.57,
+     76.55
+    ],
+    [
+     175.72,
+     74.91
+    ],
+    [
+     178.0,
+     73.45
+    ],
+    [
+     180.4,
+     72.2
+    ],
+    [
+     182.9,
+     71.17
+    ],
+    [
+     185.48,
+     70.36
+    ],
+    [
+     188.12,
+     69.77
+    ],
+    [
+     190.8,
+     69.42
+    ],
+    [
+     193.5,
+     69.3
+    ],
+    [
+     196.2,
+     69.42
+    ],
+    [
+     198.88,
+     69.77
+    ],
+    [
+     201.52,
+     70.36
+    ],
+    [
+     204.1,
+     71.17
+    ],
+    [
+     206.6,
+     72.2
+    ],
+    [
+     209.0,
+     73.45
+    ],
+    [
+     211.28,
+     74.91
+    ],
+    [
+     213.43,
+     76.55
+    ],
+    [
+     215.42,
+     78.38
+    ],
+    [
+     217.25,
+     80.37
+    ],
+    [
+     218.89,
+     82.52
+    ],
+    [
+     220.35,
+     84.8
+    ],
+    [
+     221.6,
+     87.2
+    ],
+    [
+     222.63,
+     89.7
+    ],
+    [
+     223.44,
+     92.28
+    ],
+    [
+     224.03,
+     94.92
+    ],
+    [
+     224.38,
+     97.6
+    ]
+   ],
+   "status": "documented",
+   "layer": "scene",
+   "date_bce": "soon after mid-6th c.",
+   "source": "MERTENS pp. 161-162, Abb. 282; CONTE pp. 39-40, fig. 5",
+   "note": "Ring wall an exact circle 62 m across. Position off the 560-510 plan.",
+   "center": [
+    193.5,
+    100.3
+   ],
+   "radius": 31.0,
+   "position_error_m": 3,
+   "detail": "ekklesiasterion"
+  },
+  {
+   "id": "ekklesiasterion_centre",
+   "name": "Assembly building, open centre",
+   "kind": "floor",
+   "geometry": "polygon",
+   "coords": [
+    [
+     196.75,
+     89.26
+    ],
+    [
+     202.62,
+     107.33
+    ],
+    [
+     190.25,
+     111.34
+    ],
+    [
+     184.38,
+     93.27
+    ]
+   ],
+   "status": "documented",
+   "layer": "scene",
+   "date_bce": "soon after mid-6th c.",
+   "source": "MERTENS pp. 161-162",
+   "note": "c. 12-14 x 18-20 m; mid values used. Long axis on the passages.",
+   "center": [
+    193.5,
+    100.3
+   ],
+   "size": [
+    19.0,
+    13.0
+   ],
+   "bearing": 53.0,
+   "position_error_m": 3
+  },
+  {
+   "id": "ekklesiasterion_dromos",
+   "name": "Assembly building, entrance passages",
+   "kind": "passage",
+   "geometry": "polygon",
+   "coords": [
+    [
+     187.49,
+     69.66
+    ],
+    [
+     206.65,
+     128.62
+    ],
+    [
+     199.51,
+     130.94
+    ],
+    [
+     180.35,
+     71.98
+    ]
+   ],
+   "status": "documented",
+   "layer": "scene",
+   "date_bce": "soon after mid-6th c.",
+   "source": "MERTENS pp. 161-162, Abb. 282",
+   "note": "Two passages c. 7.50 m wide on one line, at about 53 deg true (measured off the plan, good to 5 deg; the 560-510 plan gives about 49 deg).",
+   "center": [
+    193.5,
+    100.3
+   ],
+   "size": [
+    62.0,
+    7.5
+   ],
+   "bearing": 53.0,
+   "position_error_m": 3
+  },
+  {
+   "id": "zeus_agoraios_enclosure",
+   "name": "Zeus Agoraios, enclosure",
+   "kind": "enclosure",
+   "geometry": "polygon",
+   "coords": [
+    [
+     152.46,
+     97.25
+    ],
+    [
+     161.35,
+     98.66
+    ],
+    [
+     159.94,
+     107.55
+    ],
+    [
+     151.05,
+     106.14
+    ]
+   ],
+   "status": "inferred",
+   "layer": "scene",
+   "date_bce": "second half of 6th c.",
+   "source": "MERTENS p. 162, Abb. 282; CONTE p. 40",
+   "note": "About 9 m square and turned to about 116 deg, both read off Mertens's plan. Just outside the ring wall.",
+   "center": [
+    156.2,
+    102.4
+   ],
+   "size": [
+    9.0,
+    9.0
+   ],
+   "bearing": 116.0,
+   "position_error_m": 3
+  },
+  {
+   "id": "zeus_agoraios_altar",
+   "name": "Zeus Agoraios, altar",
+   "kind": "altar",
+   "geometry": "polygon",
+   "coords": [
+    [
+     156.67,
+     100.28
+    ],
+    [
+     159.18,
+     100.68
+    ],
+    [
+     158.73,
+     103.52
+    ],
+    [
+     156.22,
+     103.12
+    ]
+   ],
+   "status": "documented",
+   "layer": "scene",
+   "date_bce": "second half of 6th c.",
+   "source": "CONTE p. 40, fig. 5",
+   "note": "2.55 x 2.88 m, with an inscribed marker. Drawn off-centre in the enclosure, toward the circle.",
+   "center": [
+    157.7,
+    101.9
+   ],
+   "size": [
+    2.55,
+    2.88
+   ],
+   "bearing": 116.0,
+   "position_error_m": 3
+  },
+  {
+   "id": "dune_platform",
+   "name": "Walled sand-dune platform",
+   "kind": "platform",
+   "geometry": "polygon",
+   "coords": [
+    [
+     245.8,
+     54.8
+    ],
+    [
+     278.2,
+     62.6
+    ],
+    [
+     265.7,
+     108.0
+    ],
+    [
+     238.4,
+     102.4
+    ]
+   ],
+   "status": "inferred",
+   "layer": "scene",
+   "date_bce": "6th c.; date not confirmed",
+   "source": "CONTE pp. 33-34, 40, fig. 5",
+   "note": "About 28 x 49 m as drawn, turned to the older axis (about 113 deg). Corners read by eye. Probably a sanctuary.",
+   "position_error_m": 5
+  },
+  {
+   "id": "dune_platform_stair",
+   "name": "Dune platform, stair or ramp",
+   "kind": "stair",
+   "geometry": "polygon",
+   "coords": [
+    [
+     242.0,
+     48.95
+    ],
+    [
+     242.0,
+     64.45
+    ],
+    [
+     235.4,
+     64.45
+    ],
+    [
+     235.4,
+     48.95
+    ]
+   ],
+   "status": "inferred",
+   "layer": "scene",
+   "date_bce": "later 6th c.",
+   "source": "CONTE pp. 33-34, fig. 5",
+   "note": "At the south-west corner; reshaped to the new street direction.",
+   "position_error_m": 5
+  },
+  {
+   "id": "agora",
+   "name": "Agora, open ground",
+   "kind": "open_space",
+   "geometry": "polygon",
+   "coords": [
+    [
+     147.6,
+     -45.0
+    ],
+    [
+     393.1,
+     -45.0
+    ],
+    [
+     393.1,
+     112.0
+    ],
+    [
+     147.6,
+     112.0
+    ]
+   ],
+   "status": "inferred",
+   "layer": "scene",
+   "date_bce": "from the foundation",
+   "source": "MERTENS pp. 159, 212; CONTE p. 37",
+   "note": "From Plateia III to Plateia IV. Northern limit not known; drawn to the line of the wall.",
+   "position_error_m": 10
+  },
+  {
+   "id": "wall_west",
+   "name": "Boundary wall, west side",
+   "kind": "city_wall",
+   "geometry": "line",
+   "coords": [
+    [
+     -580.0,
+     -806.0
+    ],
+    [
+     -623.0,
+     -687.0
+    ],
+    [
+     -595.0,
+     -563.0
+    ],
+    [
+     -599.0,
+     -373.0
+    ],
+    [
+     -572.0,
+     -183.0
+    ],
+    [
+     -563.4,
+     -54.05
+    ],
+    [
+     -564.0,
+     45.0
+    ],
+    [
+     -538.0,
+     191.0
+    ]
+   ],
+   "status": "inferred",
+   "layer": "scene",
+   "date_bce": "second wall 580-560",
+   "source": "CONTE pp. 26, 31-32, fig. 4",
+   "note": "Line read off the small whole-city plan, good to about 10 percent. Ditch 12 m outside.",
+   "position_error_m": 60
+  },
+  {
+   "id": "wall_north_west",
+   "name": "Boundary wall, north side, western stretch",
+   "kind": "city_wall",
+   "geometry": "line",
+   "coords": [
+    [
+     -538.0,
+     191.0
+    ],
+    [
+     -443.0,
+     140.0
+    ],
+    [
+     -348.0,
+     77.0
+    ],
+    [
+     -234.0,
+     49.0
+    ],
+    [
+     -158.0,
+     73.0
+    ],
+    [
+     -70.8,
+     88.4
+    ]
+   ],
+   "status": "inferred",
+   "layer": "scene",
+   "date_bce": "second wall 580-560",
+   "source": "CONTE pp. 26, 31-32, fig. 4",
+   "note": "Read off the whole-city plan, good to about 10 percent.",
+   "position_error_m": 60
+  },
+  {
+   "id": "wall_north",
+   "name": "Northern limit beside the sanctuary and agora",
+   "kind": "city_wall",
+   "geometry": "line",
+   "coords": [
+    [
+     -70.8,
+     88.4
+    ],
+    [
+     100.7,
+     106.1
+    ],
+    [
+     128.4,
+     112.4
+    ],
+    [
+     150.6,
+     135.6
+    ]
+   ],
+   "status": "inferred",
+   "layer": "scene",
+   "date_bce": "second wall 580-560",
+   "source": "CONTE fig. 5, fig. 4",
+   "note": "A double line on the 560-510 plan, not labelled there. It has the place and shape of the north wall on the whole-city plan, so it is taken as the wall line.",
+   "position_error_m": 4
+  },
+  {
+   "id": "west_gate",
+   "name": "West Gate",
+   "kind": "gate",
+   "geometry": "point",
+   "coords": [
+    -563.4,
+    -54.05
+   ],
+   "status": "inferred",
+   "layer": "scene",
+   "date_bce": "mid-6th c.; towers are 4th c.",
+   "source": "CONTE pp. 31, 48, fig. 4",
+   "note": "About 700 m from Plateia III along Plateia A. Model without towers.",
+   "position_error_m": 70
+  },
+  {
+   "id": "kerameikos",
+   "name": "Potters' quarter (kerameikos)",
+   "kind": "workshop_zone",
+   "geometry": "polygon",
+   "coords": [
+    [
+     -315.0,
+     51.25
+    ],
+    [
+     -285.0,
+     51.25
+    ],
+    [
+     -285.0,
+     68.75
+    ],
+    [
+     -315.0,
+     68.75
+    ]
+   ],
+   "status": "inferred",
+   "layer": "scene",
+   "date_bce": "from mid-6th c.",
+   "source": "CONTE p. 41, fig. 4",
+   "note": "Excavated area 30 x 15-20 m, against the wall. Position good to about 10 percent.",
+   "center": [
+    -300.0,
+    60.0
+   ],
+   "size": [
+    30.0,
+    17.5
+   ],
+   "bearing": 125.0,
+   "position_error_m": 45
+  },
+  {
+   "id": "bradano",
+   "name": "Bradano, course as reconstructed",
+   "kind": "river",
+   "geometry": "line",
+   "coords": [
+    [
+     -709.0,
+     453.0
+    ],
+    [
+     -614.0,
+     377.0
+    ],
+    [
+     -481.0,
+     301.0
+    ],
+    [
+     -329.0,
+     235.0
+    ],
+    [
+     -234.0,
+     193.0
+    ],
+    [
+     -139.0,
+     191.0
+    ],
+    [
+     -63.0,
+     216.0
+    ],
+    [
+     13.0,
+     273.0
+    ],
+    [
+     70.0,
+     349.0
+    ],
+    [
+     104.0,
+     463.0
+    ],
+    [
+     118.0,
+     596.0
+    ],
+    [
+     137.0,
+     748.0
+    ],
+    [
+     175.0,
+     852.0
+    ],
+    [
+     241.0,
+     919.0
+    ],
+    [
+     336.0,
+     976.0
+    ],
+    [
+     431.0,
+     1033.0
+    ]
+   ],
+   "status": "illustrative",
+   "layer": "context",
+   "date_bce": "n/a",
+   "source": "CONTE fig. 4 (after Mertens 2006)",
+   "note": "The river as drawn on the whole-city plan. A reconstruction, read by eye.",
+   "position_error_m": 80
+  }
+ ],
+ "detail": {
+  "temple_a2": {
+   "stylobate": [
+    49.82,
+    20.55
+   ],
+   "foundations": [
+    52.5,
+    22.7
+   ],
+   "columns_front": 8,
+   "columns_flank": 17,
+   "interaxial_front": 2.64,
+   "interaxial_flank": 3.02,
+   "column_lower_diameter": 1.36,
+   "column_upper_diameter": 0.99,
+   "inner_front_row_bays_back": 2,
+   "as_drawn": {
+    "note": "Scaled off Mertens's drawings in a photographed page (Abb. 260 a, 262). His reconstruction at second hand, good to about 5 percent.",
+    "column_height": 6.45,
+    "capital_height": 0.6,
+    "abacus_width": 1.9,
+    "architrave_height": 1.1,
+    "frieze_height": 1.0,
+    "crown_height": 0.2,
+    "triglyphs_front": 15,
+    "roof_pitch_deg": 14.5,
+    "krepis_risers": 4,
+    "riser": 0.375,
+    "tread": 0.34,
+    "cella_x": [
+     -19.2,
+     12.7
+    ],
+    "cella_width": 9.8,
+    "cella_wall": 0.8,
+    "door_wall_x": 6.8,
+    "interior_columns_per_side": 7,
+    "interior_columns_x": [
+     -14.85,
+     3.4
+    ],
+    "interior_columns_offset": 2.9
+   }
+  },
+  "temple_b2": {
+   "foundations": [
+    41.6,
+    19.85
+   ],
+   "columns_front": 7,
+   "columns_flank": 15,
+   "free_flank_columns": 3,
+   "as_drawn": {
+    "note": "Scaled off Mertens's plan (Abb. 260 b). No heights are published; the heights below are borrowed from Temple A II in proportion and are illustrative.",
+    "interaxial": 2.77,
+    "colonnade_x": 19.3,
+    "cella_x": [
+     -14.6,
+     9.7
+    ],
+    "cella_width": 10.3,
+    "porch_columns_x": 13.8,
+    "porch_columns": 5,
+    "column_lower_diameter": 1.25,
+    "column_height": 6.0,
+    "entablature_height": 2.1,
+    "roof_pitch_deg": 14.5,
+    "krepis_risers": 3,
+    "riser": 0.375,
+    "tread": 0.34
+   }
+  },
+  "temple_c1": {
+   "size": [
+    9.3,
+    7.3
+   ],
+   "illustrative": {
+    "wall_height": 3.6,
+    "socle_height": 0.6,
+    "roof_pitch_deg": 18.0,
+    "note": "Sandstone socle, mud-brick walls, tiled roof with a terracotta frieze. All heights assumed."
+   }
+  },
+  "altar_a": {
+   "base": [
+    4.75,
+    20.3
+   ],
+   "illustrative": {
+    "height": 2.2,
+    "steps": 3,
+    "note": "Table altar with a small Doric entablature and gabled end walls. Height assumed."
+   }
+  },
+  "ekklesiasterion": {
+   "diameter": 62.0,
+   "ring_wall_height": 2.0,
+   "bank_slope_deg": 4.0,
+   "dromos_width": 7.5,
+   "dromos_bearing": 53.0,
+   "centre": [
+    19.0,
+    13.0
+   ],
+   "capacity": 7500,
+   "illustrative": {
+    "ring_wall_thickness": 0.9,
+    "note": "Rammed-earth banks, no stone seats. The wall partly collapsed in the early 5th century."
+   }
+  },
+  "walls": {
+   "temenos_height": 1.6,
+   "temenos_thickness": 0.6,
+   "city_wall_height": 3.0,
+   "city_wall_thickness": 2.2,
+   "ditch_offset": 12.0,
+   "note": "Only the ditch offset is published (CONTE p. 32). The rest is assumed."
+  }
+ }
+}

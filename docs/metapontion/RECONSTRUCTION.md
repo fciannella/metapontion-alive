@@ -3,7 +3,7 @@
 **Assessed:** 17 December 2026, against the material listed in [SOURCES.md](SOURCES.md).
 **Snapshot:** Metapontion c. 500 BCE.
 
-With what is in hand, two temples can be reconstructed with their elevations (the Tavole Palatine temple and urban Temple A II), the assembly building can be built almost as it was, the rest of the civic centre can be blocked out to plan accuracy, and the housing can only be massing. No geometry has been built yet. This document says what each area can reach today and what is holding the rest back.
+With what is in hand, two temples can be reconstructed with their elevations (the Tavole Palatine temple and urban Temple A II), the assembly building can be built almost as it was, the rest of the civic centre can be blocked out to plan accuracy, and the housing can only be massing. The master plan and a first blockout of the civic centre now exist; see [MASTERPLAN.md](MASTERPLAN.md). This document says what each area can reach today and what is holding the rest back.
 
 The assessment was revised after Mertens 2006, the standard publication, was read directly. It cleared the main blocker listed in the first version.
 
@@ -35,14 +35,14 @@ The model will have two modes sharing one camera and one coordinate frame, as in
 
 ## What can start today
 
-Nothing new has to be acquired for these three.
+Nothing new has to be acquired for these four. Items 2 and 3 are done in a first version.
 
 1. **Tavole Palatine in both modes.** Evidence mode from photogrammetry of the 57 images, tied to the eight ground control points. Reconstruction mode as a modelled 6 × 12 temple on the same coordinates. This is the closest equivalent to the Lagina temple and the only place with real scan data. Mertens's elevations set the proportions above the capitals; read the roof study in full before detailing the roof.
-2. **A registered master plan.** Trace the 560–510 phase plan and the city grid into one georeferenced drawing in metres. A first registration is done: [PLAN-REGISTRATION.md](PLAN-REGISTRATION.md) gives the grid bearing and the positions of the sanctuary and agora buildings, which match mapped positions to about 2 m.
-3. **A blockout of the anchor walk.** Along Plateia A, past the sanctuary, across Plateia III, into the agora. Temples as correct-footprint volumes; the assembly building at near-final geometry.
-4. **Temple A II as a second full temple.** Plan, order and heights are now good enough to model it in Reconstruction mode, with every height labelled as taken from Mertens's drawing.
+2. **A registered master plan.** **Done:** [MASTERPLAN.md](MASTERPLAN.md). The 560–510 phase and the city frame are in one georeferenced plan in metres, generated from the published dimensions and the measured positions. The registration behind it: [PLAN-REGISTRATION.md](PLAN-REGISTRATION.md) gives the grid bearing and the positions of the sanctuary and agora buildings, which match mapped positions to about 2 m.
+3. **A blockout of the anchor walk.** **Done as massing:** along Plateia A, past the sanctuary, across Plateia III, into the agora. Temples A II and B II with their colonnades, the assembly building at its published geometry, houses as illustrative volumes.
+4. **Temple A II as a second full temple.** **First version done:** [TEMPLE-A2.md](TEMPLE-A2.md). Plan, order and heights are modelled, with every height labelled as taken from Mertens's drawing. Colour, the painted roof edge and member profiles are still to do.
 
-The suggested order is Tavole Palatine first, because it is the one piece that can reach finished quality today, with the master plan alongside it, because everything urban depends on it. Temple A II follows, since it shares the same "Achaean" order and the same kind of first roof.
+The order followed is the town first: master plan, blockout, then Temple A II in detail. The Tavole Palatine temple stands 3.6 km outside the town and becomes a scene of its own afterwards; it is still the one piece that can reach finished quality from survey data.
 
 ## What blocks the rest
 

@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1590" font-family="Helvetica,Arial,sans-serif">
+<rect width="1400" height="1590" fill="#f6f3ec"/>
+<text x="40" y="52" font-size="28" fill="#2b2a26">Metapontion c. 500 BCE · master plan</text>
+<text x="40" y="78" font-size="14" fill="#77726a">Generated from published dimensions and from positions measured off published plans. Local metres from the centre of Temple A II; Plateia A runs left to right.</text>
+<clipPath id="c1"><rect x="40" y="100" width="1320" height="810"/></clipPath>
+<rect x="40" y="100" width="1320" height="810" fill="#fbf9f4" stroke="#77726a" stroke-width="0.6"/>
+<g clip-path="url(#c1)">
+<path d="M685.5,717.7 L1397.5,717.7 L1397.5,262.4 L685.5,262.4 Z" fill="#f1ecdf" stroke="#77726a" stroke-width="0.55" stroke-dasharray="5 3"/>
+<path d="M-1376.4,770.2 L1503.3,770.2 L1503.3,717.7 L-1376.4,717.7 Z" fill="#e3dccb" stroke="#77726a" stroke-width="0.55" stroke-dasharray="5 3"/>
+<path d="M621.7,1882.5 L685.5,1882.5 L685.5,262.4 L621.7,262.4 Z" fill="#e3dccb" stroke="#77726a" stroke-width="0.55"/>
+<path d="M1397.5,1882.5 L1435.2,1882.5 L1435.2,262.4 L1397.5,262.4 Z" fill="#e3dccb" stroke="#77726a" stroke-width="0.55"/>
+<path d="M-1376.4,1882.5 L1503.3,1882.5 L1503.3,1838.4 L-1376.4,1838.4 Z" fill="#e3dccb" stroke="#77726a" stroke-width="0.55"/>
+<path d="M285.3,1882.5 L323.0,1882.5 L323.0,770.2 L285.3,770.2 Z" fill="#e3dccb" stroke="#77726a" stroke-width="0.55" stroke-dasharray="5 3" opacity="0.55"/>
+<path d="M-826.8,1882.5 L-789.1,1882.5 L-789.1,770.2 L-826.8,770.2 Z" fill="#e3dccb" stroke="#77726a" stroke-width="0.55" stroke-dasharray="5 3" opacity="0.55"/>
+<path d="M-789.1,871.7 L621.7,871.7 L621.7,770.2 L-789.1,770.2 Z" fill="#efe9dc" stroke="#77726a" stroke-width="0.55" stroke-dasharray="1.5 3"/>
+<path d="M-789.1,992.5 L621.7,992.5 L621.7,891.0 L-789.1,891.0 Z" fill="#efe9dc" stroke="#77726a" stroke-width="0.55" stroke-dasharray="1.5 3"/>
+<path d="M-789.1,1113.4 L621.7,1113.4 L621.7,1011.9 L-789.1,1011.9 Z" fill="#efe9dc" stroke="#77726a" stroke-width="0.55" stroke-dasharray="1.5 3"/>
+<path d="M-789.1,1234.2 L621.7,1234.2 L621.7,1132.7 L-789.1,1132.7 Z" fill="#efe9dc" stroke="#77726a" stroke-width="0.55" stroke-dasharray="1.5 3"/>
+<path d="M-789.1,1355.0 L621.7,1355.0 L621.7,1253.5 L-789.1,1253.5 Z" fill="#efe9dc" stroke="#77726a" stroke-width="0.55" stroke-dasharray="1.5 3"/>
+<path d="M-789.1,1475.9 L621.7,1475.9 L621.7,1374.4 L-789.1,1374.4 Z" fill="#efe9dc" stroke="#77726a" stroke-width="0.55" stroke-dasharray="1.5 3"/>
+<path d="M-789.1,1596.7 L621.7,1596.7 L621.7,1495.2 L-789.1,1495.2 Z" fill="#efe9dc" stroke="#77726a" stroke-width="0.55" stroke-dasharray="1.5 3"/>
+<path d="M-789.1,1717.6 L621.7,1717.6 L621.7,1616.1 L-789.1,1616.1 Z" fill="#efe9dc" stroke="#77726a" stroke-width="0.55" stroke-dasharray="1.5 3"/>
+<path d="M-789.1,1838.4 L621.7,1838.4 L621.7,1736.9 L-789.1,1736.9 Z" fill="#efe9dc" stroke="#77726a" stroke-width="0.55" stroke-dasharray="1.5 3"/>
+<path d="M685.5,871.7 L1397.5,871.7 L1397.5,770.2 L685.5,770.2 Z" fill="#efe9dc" stroke="#77726a" stroke-width="0.55" stroke-dasharray="1.5 3"/>
+<path d="M685.5,992.5 L1397.5,992.5 L1397.5,891.0 L685.5,891.0 Z" fill="#efe9dc" stroke="#77726a" stroke-width="0.55" stroke-dasharray="1.5 3"/>
+<path d="M685.5,1113.4 L1397.5,1113.4 L1397.5,1011.9 L685.5,1011.9 Z" fill="#efe9dc" stroke="#77726a" stroke-width="0.55" stroke-dasharray="1.5 3"/>
+<path d="M685.5,1234.2 L1397.5,1234.2 L1397.5,1132.7 L685.5,1132.7 Z" fill="#efe9dc" stroke="#77726a" stroke-width="0.55" stroke-dasharray="1.5 3"/>
+<path d="M685.5,1355.0 L1397.5,1355.0 L1397.5,1253.5 L685.5,1253.5 Z" fill="#efe9dc" stroke="#77726a" stroke-width="0.55" stroke-dasharray="1.5 3"/>
+<path d="M685.5,1475.9 L1397.5,1475.9 L1397.5,1374.4 L685.5,1374.4 Z" fill="#efe9dc" stroke="#77726a" stroke-width="0.55" stroke-dasharray="1.5 3"/>
+<path d="M685.5,1596.7 L1397.5,1596.7 L1397.5,1495.2 L685.5,1495.2 Z" fill="#efe9dc" stroke="#77726a" stroke-width="0.55" stroke-dasharray="1.5 3"/>
+<path d="M685.5,1717.6 L1397.5,1717.6 L1397.5,1616.1 L685.5,1616.1 Z" fill="#efe9dc" stroke="#77726a" stroke-width="0.55" stroke-dasharray="1.5 3"/>
+<path d="M685.5,1838.4 L1397.5,1838.4 L1397.5,1736.9 L685.5,1736.9 Z" fill="#efe9dc" stroke="#77726a" stroke-width="0.55" stroke-dasharray="1.5 3"/>
+<path d="M195.4,507.4 L194.7,502.2 L192.7,497.3 L189.5,493.1 L185.3,489.9 L180.4,487.8 L175.1,487.1 L169.9,487.8 L165.0,489.9 L160.8,493.1 L157.6,497.3 L155.5,502.2 L154.8,507.4 L155.5,512.7 L157.6,517.6 L160.8,521.8 L165.0,525.0 L169.9,527.1 L175.1,527.8 L180.4,527.1 L185.3,525.0 L189.5,521.8 L192.7,517.6 L194.7,512.7 Z" fill="#d8d2c4" stroke="#77726a" stroke-width="1.1" stroke-dasharray="1.5 3"/>
+<path d="M469.5,497.9 L468.8,492.6 L466.8,487.7 L463.5,483.5 L459.3,480.3 L454.4,478.3 L449.2,477.6 L443.9,478.3 L439.0,480.3 L434.8,483.5 L431.6,487.7 L429.6,492.6 L428.9,497.9 L429.6,503.1 L431.6,508.0 L434.8,512.2 L439.0,515.5 L443.9,517.5 L449.2,518.2 L454.4,517.5 L459.3,515.5 L463.5,512.2 L466.8,508.0 L468.8,503.1 Z" fill="#d8d2c4" stroke="#77726a" stroke-width="1.1" stroke-dasharray="1.5 3"/>
+<path d="M267.6,543.7 L267.3,541.1 L266.3,538.6 L264.7,536.5 L262.6,534.9 L260.1,533.9 L257.5,533.5 L254.9,533.9 L252.4,534.9 L250.3,536.5 L248.7,538.6 L247.7,541.1 L247.3,543.7 L247.7,546.3 L248.7,548.8 L250.3,550.9 L252.4,552.5 L254.9,553.5 L257.5,553.8 L260.1,553.5 L262.6,552.5 L264.7,550.9 L266.3,548.8 L267.3,546.3 Z" fill="#d8d2c4" stroke="#77726a" stroke-width="1.1" stroke-dasharray="1.5 3"/>
+<path d="M970.3,428.3 L1064.3,405.7 L1028.0,274.0 L948.9,290.2 Z" fill="#e2d3ae" stroke="#2b2a26" stroke-width="1.1" stroke-dasharray="5 3"/>
+<path d="M959.3,445.2 L959.3,400.3 L940.2,400.3 L940.2,445.2 Z" fill="#c9b88e" stroke="#2b2a26" stroke-width="1.1" stroke-dasharray="5 3"/>
+<path d="M908.5,296.3 L908.2,288.5 L907.2,280.7 L905.5,273.1 L903.1,265.6 L900.1,258.3 L896.5,251.4 L892.3,244.8 L887.5,238.5 L882.2,232.8 L876.4,227.5 L870.2,222.7 L863.6,218.5 L856.6,214.8 L849.4,211.9 L841.9,209.5 L834.3,207.8 L826.5,206.8 L818.6,206.4 L810.8,206.8 L803.0,207.8 L795.4,209.5 L787.9,211.9 L780.7,214.8 L773.7,218.5 L767.1,222.7 L760.9,227.5 L755.1,232.8 L749.8,238.5 L745.0,244.8 L740.8,251.4 L737.2,258.3 L734.2,265.6 L731.8,273.1 L730.1,280.7 L729.1,288.5 L728.8,296.3 L729.1,304.2 L730.1,311.9 L731.8,319.6 L734.2,327.1 L737.2,334.3 L740.8,341.3 L745.0,347.9 L749.8,354.1 L755.1,359.9 L760.9,365.2 L767.1,370.0 L773.7,374.2 L780.7,377.8 L787.9,380.8 L795.4,383.2 L803.0,384.9 L810.8,385.9 L818.6,386.2 L826.5,385.9 L834.3,384.9 L841.9,383.2 L849.4,380.8 L856.6,377.8 L863.6,374.2 L870.2,370.0 L876.4,365.2 L882.2,359.9 L887.5,354.1 L892.3,347.9 L896.5,341.3 L900.1,334.3 L903.1,327.1 L905.5,319.6 L907.2,311.9 L908.2,304.2 Z" fill="#d9c9a3" stroke="#2b2a26" stroke-width="1.1"/>
+<path d="M801.2,385.2 L856.8,214.2 L836.1,207.5 L780.5,378.5 Z" fill="#f6f3ec" stroke="#2b2a26" stroke-width="1.1"/>
+<path d="M828.1,328.3 L845.1,275.9 L809.2,264.3 L792.2,316.7 Z" fill="#f6f3ec" stroke="#2b2a26" stroke-width="1.1"/>
+<path d="M181.4,620.1 L333.6,620.1 L333.6,554.3 L181.4,554.3 Z" fill="none" stroke="#2b2a26" stroke-width="1.1"/>
+<path d="M185.3,617.0 L329.7,617.0 L329.7,557.4 L185.3,557.4 Z" fill="#b9763f" stroke="#2b2a26" stroke-width="1.1"/>
+<path d="M206.8,532.8 L327.4,532.8 L327.4,475.2 L206.8,475.2 Z" fill="#b9763f" stroke="#2b2a26" stroke-width="1.1"/>
+<path d="M223.7,678.6 L250.6,675.8 L248.3,654.7 L221.5,657.6 Z" fill="#b9763f" stroke="#2b2a26" stroke-width="1.1"/>
+<path d="M286.2,664.3 L294.9,663.4 L293.2,647.5 L284.5,648.4 Z" fill="#8c4f2a" stroke="#2b2a26" stroke-width="1.1" stroke-dasharray="5 3"/>
+<path d="M433.0,616.3 L446.5,613.6 L435.2,555.8 L421.7,558.5 Z" fill="#8c4f2a" stroke="#2b2a26" stroke-width="1.1"/>
+<path d="M418.9,526.0 L432.3,523.1 L420.4,466.9 L406.9,469.8 Z" fill="#8c4f2a" stroke="#2b2a26" stroke-width="1.1" stroke-dasharray="5 3"/>
+<path d="M711.8,296.4 L719.1,295.2 L717.8,287.0 L710.5,288.2 Z" fill="#8c4f2a" stroke="#2b2a26" stroke-width="1.1"/>
+<path d="M699.6,305.2 L725.4,301.1 L721.3,275.3 L695.5,279.4 Z" fill="none" stroke="#2b2a26" stroke-width="1.1" stroke-dasharray="5 3"/>
+<path d="M210.8,641.1 L344.8,629.3 L339.0,562.3 L205.0,574.1 Z" fill="none" stroke="#2b2a26" stroke-width="1.1" stroke-dasharray="5 3" opacity="0.55"/>
+<path d="M136.0,411.2 L151.9,717.7" fill="none" stroke="#5b8aa6" stroke-width="1.1" stroke-dasharray="1.5 3"/>
+<path d="M621.7,717.7 L621.7,262.4" fill="none" stroke="#2b2a26" stroke-width="1.1" stroke-dasharray="5 3"/>
+<path d="M154.3,479.6 L166.4,717.1" fill="none" stroke="#2b2a26" stroke-width="1.7600000000000002"/>
+<path d="M150.5,411.2 L154.3,479.6" fill="none" stroke="#2b2a26" stroke-width="1.7600000000000002" stroke-dasharray="5 3"/>
+<path d="M166.4,717.1 L271.4,717.1" fill="none" stroke="#2b2a26" stroke-width="1.7600000000000002"/>
+<path d="M271.4,717.1 L354.9,717.1 L621.7,717.7" fill="none" stroke="#2b2a26" stroke-width="1.7600000000000002" stroke-dasharray="5 3"/>
+<path d="M-1424.5,2924.6 L-1549.2,2579.5 L-1468.0,2219.9 L-1479.6,1668.9 L-1401.3,1117.9 L-1376.4,743.9 L-1378.1,456.7 L-1302.7,33.3" fill="none" stroke="#5a4632" stroke-width="2.4200000000000004" stroke-dasharray="5 3"/>
+<path d="M-1302.7,33.3 L-1027.2,181.2 L-751.7,363.9 L-421.1,445.1 L-200.7,375.5 L52.2,330.8" fill="none" stroke="#5a4632" stroke-width="2.4200000000000004" stroke-dasharray="5 3"/>
+<path d="M52.2,330.8 L549.5,279.5 L629.9,261.2 L694.2,194.0" fill="none" stroke="#5a4632" stroke-width="2.4200000000000004" stroke-dasharray="5 3"/>
+<path d="M-1798.6,-726.5 L-1523.1,-506.1 L-1137.4,-285.7 L-696.6,-94.3 L-421.1,27.5 L-145.6,33.3 L74.8,-39.2 L295.2,-204.5 L460.5,-424.9 L559.1,-755.5 L599.7,-1141.2 L654.8,-1582.0 L765.0,-1883.6 L956.4,-2077.9 L1231.9,-2243.2 L1507.4,-2408.5" fill="none" stroke="#5b8aa6" stroke-width="3.3000000000000003" stroke-dasharray="1.5 3"/>
+<rect x="-1380.4" y="739.9" width="8" height="8" fill="#2b2a26"/>
+<path d="M-656.0,438.6 L-569.0,438.6 L-569.0,387.8 L-656.0,387.8 Z" fill="#c98f5a" stroke="#2b2a26" stroke-width="1.1" stroke-dasharray="5 3"/>
+<text x="257.5" y="594.5" font-size="13" text-anchor="middle" fill="#fff">Temple A II</text>
+<text x="267.1" y="510.3" font-size="13" text-anchor="middle" fill="#fff">Temple B II</text>
+<text x="236.0" y="697.4" font-size="11" text-anchor="middle" fill="#2b2a26">C I</text>
+<text x="466.3" y="598.8" font-size="10" text-anchor="start" fill="#2b2a26">altar of A</text>
+<text x="451.8" y="462.5" font-size="10" text-anchor="start" fill="#2b2a26">altar of B</text>
+<text x="818.6" y="421.9" font-size="13" text-anchor="middle" fill="#2b2a26">Assembly building</text>
+<text x="818.6" y="448.0" font-size="10" text-anchor="middle" fill="#77726a">62 m across · earth banks</text>
+<text x="724.4" y="332.0" font-size="10" text-anchor="end" fill="#2b2a26">Zeus Agoraios</text>
+<text x="1002.8" y="337.8" font-size="11" text-anchor="middle" fill="#2b2a26">dune</text>
+<text x="1002.8" y="369.7" font-size="11" text-anchor="middle" fill="#2b2a26">platform</text>
+<text x="1127.5" y="558.2" font-size="15" text-anchor="middle" fill="#77726a">AGORA</text>
+<text x="388.0" y="369.7" font-size="15" text-anchor="middle" fill="#77726a">SANCTUARY</text>
+<text x="982.5" y="755.5" font-size="12" text-anchor="middle" fill="#77726a">PLATEIA A · 18.10 m</text>
+<text x="665.2" y="659.7" font-size="12" fill="#77726a" text-anchor="middle" transform="rotate(-90 665.2 659.7)">PLATEIA III · 22 m</text>
+<text x="193.7" y="305.9" font-size="10" text-anchor="start" fill="#77726a" font-style="italic">north boundary wall</text>
+<text x="129.9" y="442.2" font-size="10" text-anchor="end" fill="#5b8aa6" font-style="italic">drain</text>
+<text x="460.5" y="827.9" font-size="10" text-anchor="middle" fill="#77726a" font-style="italic">house strips, 35 m deep (illustrative)</text>
+<text x="304.2" y="790.2" font-size="9" text-anchor="middle" fill="#77726a" font-style="italic">Plateia II?</text>
+<text x="373.5" y="624.9" font-size="9" text-anchor="start" fill="#77726a" font-style="italic">A I trenches</text>
+</g>
+<path d="M56,890 V894 H201.0 V890" fill="none" stroke="#2b2a26" stroke-width="1.2"/>
+<text x="128.5" y="887" font-size="11" text-anchor="middle" fill="#2b2a26">50 m</text>
+<circle cx="1326" cy="138" r="25" fill="#fbf9f4" stroke="#77726a" stroke-width="0.6"/>
+<path d="M1337.5,154.4 L1314.5,121.6" stroke="#2b2a26" stroke-width="1.4"/>
+<circle cx="1314.5" cy="121.6" r="3" fill="#2b2a26"/>
+<text x="1309.4" y="118.2" font-size="11" text-anchor="middle" fill="#2b2a26">N</text>
+<clipPath id="c2"><rect x="40" y="960" width="860" height="590"/></clipPath>
+<rect x="40" y="960" width="860" height="590" fill="#fbf9f4" stroke="#77726a" stroke-width="0.6"/>
+<g clip-path="url(#c2)">
+<path d="M565.5,1186.3 L717.7,1186.3 L717.7,1089.0 L565.5,1089.0 Z" fill="#f1ecdf" stroke="#77726a" stroke-width="0.4" stroke-dasharray="5 3"/>
+<path d="M124.7,1197.5 L740.4,1197.5 L740.4,1186.3 L124.7,1186.3 Z" fill="#e3dccb" stroke="#77726a" stroke-width="0.4" stroke-dasharray="5 3"/>
+<path d="M551.9,1435.3 L565.5,1435.3 L565.5,1089.0 L551.9,1089.0 Z" fill="#e3dccb" stroke="#77726a" stroke-width="0.4"/>
+<path d="M717.7,1435.3 L725.8,1435.3 L725.8,1089.0 L717.7,1089.0 Z" fill="#e3dccb" stroke="#77726a" stroke-width="0.4"/>
+<path d="M124.7,1435.3 L740.4,1435.3 L740.4,1425.9 L124.7,1425.9 Z" fill="#e3dccb" stroke="#77726a" stroke-width="0.4"/>
+<path d="M480.0,1435.3 L488.0,1435.3 L488.0,1197.5 L480.0,1197.5 Z" fill="#e3dccb" stroke="#77726a" stroke-width="0.4" stroke-dasharray="5 3" opacity="0.55"/>
+<path d="M242.2,1435.3 L250.2,1435.3 L250.2,1197.5 L242.2,1197.5 Z" fill="#e3dccb" stroke="#77726a" stroke-width="0.4" stroke-dasharray="5 3" opacity="0.55"/>
+<path d="M250.2,1219.2 L551.9,1219.2 L551.9,1197.5 L250.2,1197.5 Z" fill="#efe9dc" stroke="#77726a" stroke-width="0.4" stroke-dasharray="1.5 3"/>
+<path d="M250.2,1245.1 L551.9,1245.1 L551.9,1223.4 L250.2,1223.4 Z" fill="#efe9dc" stroke="#77726a" stroke-width="0.4" stroke-dasharray="1.5 3"/>
+<path d="M250.2,1270.9 L551.9,1270.9 L551.9,1249.2 L250.2,1249.2 Z" fill="#efe9dc" stroke="#77726a" stroke-width="0.4" stroke-dasharray="1.5 3"/>
+<path d="M250.2,1296.7 L551.9,1296.7 L551.9,1275.0 L250.2,1275.0 Z" fill="#efe9dc" stroke="#77726a" stroke-width="0.4" stroke-dasharray="1.5 3"/>
+<path d="M250.2,1322.6 L551.9,1322.6 L551.9,1300.9 L250.2,1300.9 Z" fill="#efe9dc" stroke="#77726a" stroke-width="0.4" stroke-dasharray="1.5 3"/>
+<path d="M250.2,1348.4 L551.9,1348.4 L551.9,1326.7 L250.2,1326.7 Z" fill="#efe9dc" stroke="#77726a" stroke-width="0.4" stroke-dasharray="1.5 3"/>
+<path d="M250.2,1374.2 L551.9,1374.2 L551.9,1352.5 L250.2,1352.5 Z" fill="#efe9dc" stroke="#77726a" stroke-width="0.4" stroke-dasharray="1.5 3"/>
+<path d="M250.2,1400.1 L551.9,1400.1 L551.9,1378.4 L250.2,1378.4 Z" fill="#efe9dc" stroke="#77726a" stroke-width="0.4" stroke-dasharray="1.5 3"/>
+<path d="M250.2,1425.9 L551.9,1425.9 L551.9,1404.2 L250.2,1404.2 Z" fill="#efe9dc" stroke="#77726a" stroke-width="0.4" stroke-dasharray="1.5 3"/>
+<path d="M565.5,1219.2 L717.7,1219.2 L717.7,1197.5 L565.5,1197.5 Z" fill="#efe9dc" stroke="#77726a" stroke-width="0.4" stroke-dasharray="1.5 3"/>
+<path d="M565.5,1245.1 L717.7,1245.1 L717.7,1223.4 L565.5,1223.4 Z" fill="#efe9dc" stroke="#77726a" stroke-width="0.4" stroke-dasharray="1.5 3"/>
+<path d="M565.5,1270.9 L717.7,1270.9 L717.7,1249.2 L565.5,1249.2 Z" fill="#efe9dc" stroke="#77726a" stroke-width="0.4" stroke-dasharray="1.5 3"/>
+<path d="M565.5,1296.7 L717.7,1296.7 L717.7,1275.0 L565.5,1275.0 Z" fill="#efe9dc" stroke="#77726a" stroke-width="0.4" stroke-dasharray="1.5 3"/>
+<path d="M565.5,1322.6 L717.7,1322.6 L717.7,1300.9 L565.5,1300.9 Z" fill="#efe9dc" stroke="#77726a" stroke-width="0.4" stroke-dasharray="1.5 3"/>
+<path d="M565.5,1348.4 L717.7,1348.4 L717.7,1326.7 L565.5,1326.7 Z" fill="#efe9dc" stroke="#77726a" stroke-width="0.4" stroke-dasharray="1.5 3"/>
+<path d="M565.5,1374.2 L717.7,1374.2 L717.7,1352.5 L565.5,1352.5 Z" fill="#efe9dc" stroke="#77726a" stroke-width="0.4" stroke-dasharray="1.5 3"/>
+<path d="M565.5,1400.1 L717.7,1400.1 L717.7,1378.4 L565.5,1378.4 Z" fill="#efe9dc" stroke="#77726a" stroke-width="0.4" stroke-dasharray="1.5 3"/>
+<path d="M565.5,1425.9 L717.7,1425.9 L717.7,1404.2 L565.5,1404.2 Z" fill="#efe9dc" stroke="#77726a" stroke-width="0.4" stroke-dasharray="1.5 3"/>
+<path d="M626.4,1124.4 L646.5,1119.6 L638.7,1091.4 L621.8,1094.9 Z" fill="#e2d3ae" stroke="#2b2a26" stroke-width="0.8" stroke-dasharray="5 3"/>
+<path d="M613.2,1096.2 L613.1,1094.5 L612.9,1092.9 L612.5,1091.2 L612.0,1089.6 L611.4,1088.1 L610.6,1086.6 L609.7,1085.2 L608.7,1083.9 L607.6,1082.6 L606.3,1081.5 L605.0,1080.5 L603.6,1079.6 L602.1,1078.8 L600.5,1078.2 L598.9,1077.7 L597.3,1077.3 L595.6,1077.1 L594.0,1077.0 L592.3,1077.1 L590.6,1077.3 L589.0,1077.7 L587.4,1078.2 L585.8,1078.8 L584.4,1079.6 L582.9,1080.5 L581.6,1081.5 L580.4,1082.6 L579.2,1083.9 L578.2,1085.2 L577.3,1086.6 L576.5,1088.1 L575.9,1089.6 L575.4,1091.2 L575.0,1092.9 L574.8,1094.5 L574.8,1096.2 L574.8,1097.9 L575.0,1099.5 L575.4,1101.2 L575.9,1102.8 L576.5,1104.3 L577.3,1105.8 L578.2,1107.2 L579.2,1108.6 L580.4,1109.8 L581.6,1110.9 L582.9,1112.0 L584.4,1112.9 L585.8,1113.6 L587.4,1114.3 L589.0,1114.8 L590.6,1115.1 L592.3,1115.4 L594.0,1115.4 L595.6,1115.4 L597.3,1115.1 L598.9,1114.8 L600.5,1114.3 L602.1,1113.6 L603.6,1112.9 L605.0,1112.0 L606.3,1110.9 L607.6,1109.8 L608.7,1108.6 L609.7,1107.2 L610.6,1105.8 L611.4,1104.3 L612.0,1102.8 L612.5,1101.2 L612.9,1099.5 L613.1,1097.9 Z" fill="#d9c9a3" stroke="#2b2a26" stroke-width="0.8"/>
+<path d="M458.6,1164.8 L489.4,1164.8 L489.4,1152.0 L458.6,1152.0 Z" fill="#b9763f" stroke="#2b2a26" stroke-width="0.8"/>
+<path d="M463.1,1146.8 L488.9,1146.8 L488.9,1134.5 L463.1,1134.5 Z" fill="#b9763f" stroke="#2b2a26" stroke-width="0.8"/>
+<path d="M466.8,1177.9 L472.5,1177.3 L472.0,1172.8 L466.3,1173.4 Z" fill="#b9763f" stroke="#2b2a26" stroke-width="0.8"/>
+<path d="M480.1,1174.9 L482.0,1174.7 L481.6,1171.3 L479.8,1171.5 Z" fill="#8c4f2a" stroke="#2b2a26" stroke-width="0.8" stroke-dasharray="5 3"/>
+<path d="M511.5,1164.6 L514.4,1164.0 L512.0,1151.7 L509.1,1152.3 Z" fill="#8c4f2a" stroke="#2b2a26" stroke-width="0.8"/>
+<path d="M508.5,1145.3 L511.4,1144.7 L508.8,1132.7 L505.9,1133.3 Z" fill="#8c4f2a" stroke="#2b2a26" stroke-width="0.8" stroke-dasharray="5 3"/>
+<path d="M571.1,1096.2 L572.7,1096.0 L572.4,1094.2 L570.9,1094.5 Z" fill="#8c4f2a" stroke="#2b2a26" stroke-width="0.8"/>
+<path d="M551.9,1186.3 L551.9,1089.0" fill="none" stroke="#2b2a26" stroke-width="0.8" stroke-dasharray="5 3"/>
+<path d="M451.9,1135.4 L454.5,1186.2" fill="none" stroke="#2b2a26" stroke-width="1.2800000000000002"/>
+<path d="M451.1,1120.8 L451.9,1135.4" fill="none" stroke="#2b2a26" stroke-width="1.2800000000000002" stroke-dasharray="5 3"/>
+<path d="M454.5,1186.2 L477.0,1186.2" fill="none" stroke="#2b2a26" stroke-width="1.2800000000000002"/>
+<path d="M477.0,1186.2 L494.8,1186.2 L551.9,1186.3" fill="none" stroke="#2b2a26" stroke-width="1.2800000000000002" stroke-dasharray="5 3"/>
+<path d="M114.4,1658.1 L87.7,1584.3 L105.1,1507.5 L102.6,1389.7 L119.4,1271.9 L124.7,1191.9 L124.3,1130.5 L140.4,1040.0" fill="none" stroke="#5a4632" stroke-width="1.7600000000000002" stroke-dasharray="5 3"/>
+<path d="M140.4,1040.0 L199.3,1071.6 L258.2,1110.7 L328.9,1128.0 L376.0,1113.1 L430.1,1103.6" fill="none" stroke="#5a4632" stroke-width="1.7600000000000002" stroke-dasharray="5 3"/>
+<path d="M430.1,1103.6 L536.4,1092.6 L553.6,1088.7 L567.4,1074.3" fill="none" stroke="#5a4632" stroke-width="1.7600000000000002" stroke-dasharray="5 3"/>
+<path d="M34.4,877.5 L93.3,924.7 L175.8,971.8 L270.0,1012.7 L328.9,1038.7 L387.8,1040.0 L434.9,1024.5 L482.1,989.1 L517.4,942.0 L538.5,871.3 L547.2,788.9 L558.9,694.6 L582.5,630.2 L623.4,588.6 L682.3,553.3 L741.2,517.9" fill="none" stroke="#5b8aa6" stroke-width="2.4000000000000004" stroke-dasharray="1.5 3"/>
+<rect x="120.7" y="1187.9" width="8" height="8" fill="#2b2a26"/>
+<path d="M278.7,1126.6 L297.3,1126.6 L297.3,1115.8 L278.7,1115.8 Z" fill="#c98f5a" stroke="#2b2a26" stroke-width="0.8" stroke-dasharray="5 3"/>
+<text x="117.3" y="1195.6" font-size="11" text-anchor="end" fill="#2b2a26">West Gate</text>
+<text x="288.0" y="1107.6" font-size="11" text-anchor="middle" fill="#2b2a26">potters&#x27; quarter</text>
+<text x="319.0" y="1184.5" font-size="11" text-anchor="middle" fill="#77726a">Plateia A</text>
+<text x="319.0" y="1421.9" font-size="11" text-anchor="middle" fill="#77726a">Plateia B</text>
+<text x="246.2" y="1313.4" font-size="11" text-anchor="middle" fill="#77726a">I?</text>
+<text x="484.0" y="1313.4" font-size="11" text-anchor="middle" fill="#77726a">II?</text>
+<text x="558.7" y="1313.4" font-size="11" text-anchor="middle" fill="#77726a">III</text>
+<text x="721.8" y="1313.4" font-size="11" text-anchor="middle" fill="#77726a">IV</text>
+<text x="269.4" y="1012.7" font-size="12" text-anchor="middle" fill="#5b8aa6" font-style="italic">Bradano</text>
+<text x="77.2" y="1344.4" font-size="11" text-anchor="start" fill="#5a4632" font-style="italic">wall</text>
+</g>
+<path d="M56,1530 V1534 H180.0 V1530" fill="none" stroke="#2b2a26" stroke-width="1.2"/>
+<text x="118.0" y="1527" font-size="11" text-anchor="middle" fill="#2b2a26">200 m</text>
+<circle cx="866" cy="998" r="25" fill="#fbf9f4" stroke="#77726a" stroke-width="0.6"/>
+<path d="M877.5,1014.4 L854.5,981.6" stroke="#2b2a26" stroke-width="1.4"/>
+<circle cx="854.5" cy="981.6" r="3" fill="#2b2a26"/>
+<text x="849.4" y="978.2" font-size="11" text-anchor="middle" fill="#2b2a26">N</text>
+<text x="40" y="1572" font-size="12" fill="#77726a">City frame. Outside the civic centre, positions come from a small schematic plan and are good to about 10 percent.</text>
+<text x="940" y="980" font-size="15" fill="#2b2a26">How to read it</text>
+<path d="M940,1004 H984" stroke="#2b2a26" stroke-width="1.6"/>
+<text x="996" y="1008" font-size="12" fill="#2b2a26">Documented: excavated or printed in a source</text>
+<path d="M940,1028 H984" stroke="#2b2a26" stroke-width="1.6" stroke-dasharray="5 3"/>
+<text x="996" y="1032" font-size="12" fill="#2b2a26">Inferred: a source's reconstruction, or measured off a plan</text>
+<path d="M940,1052 H984" stroke="#2b2a26" stroke-width="1.6" stroke-dasharray="1.5 3"/>
+<text x="996" y="1056" font-size="12" fill="#2b2a26">Illustrative: form or place assumed</text>
+<rect x="940" y="1069" width="44" height="12" fill="#b9763f" opacity="0.55" stroke="#2b2a26" stroke-width="0.8"/>
+<text x="996" y="1080" font-size="12" fill="#2b2a26">Faded: off by default, or evidence only</text>
+<text x="940" y="1130" font-size="12" fill="#77726a">Frame: x along Plateia A (125° true), y toward the Bradano (35° true).</text>
+<text x="940" y="1150" font-size="12" fill="#77726a">Origin: centre of Temple A II, 40.383734 N, 16.823596 E.</text>
+<text x="940" y="1170" font-size="12" fill="#77726a">55 features: 14 documented, 18 inferred, 23 illustrative.</text>
+<text x="940" y="1190" font-size="12" fill="#77726a">Sanctuary and agora positions are good to 2–3 m.</text>
+<text x="940" y="1210" font-size="12" fill="#77726a">Sources: Mertens 2006; Conte 2022 (plans after De Stefano 2020</text>
+<text x="940" y="1230" font-size="12" fill="#77726a">and Mertens 2006); Perseus site catalogue; OpenStreetMap.</text>
+</svg>

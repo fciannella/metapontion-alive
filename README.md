@@ -2,18 +2,24 @@
 
 A project to build a walkable, historically defensible 3D model of the Greek colony of Metapontion (Latin Metapontum; modern Metaponto, Basilicata) as it stood around 500 BCE. It follows [Lagina Alive](https://github.com/fciannella/lagina-alive), which did the same for the sanctuary of Hekate at Lagina.
 
-**Status, 17 December 2026: research phase.** The repository holds the facts gathered so far and an assessment of what they are enough to build. No geometry has been built yet.
+**Status, 17 December 2026: first geometry.** The repository holds the facts gathered so far, a master plan of the civic centre generated from them, a 3D blockout generated from the plan, and a first detailed model of Temple A II. No archaeologist has reviewed any of it.
+
+![Blockout of the civic centre, c. 500 BCE](docs/metapontion/blockout/01-civic-centre-aerial.jpg)
+
+*The sanctuary (left), Plateia III and the agora with the assembly building (right), seen from the south-east. Massing only, apart from Temple A II; the houses are illustrative.*
 
 ## Start here
 
 | Document | What it answers |
 |---|---|
-| [docs/metapontion/FINDINGS.md](docs/metapontion/FINDINGS.md) | What stood at c. 500 BCE, how big it was, and which source says so. Includes the 25 places where sources disagree, with the ones now settled marked, and the list of what is still missing. |
+| [docs/metapontion/FINDINGS.md](docs/metapontion/FINDINGS.md) | What stood at c. 500 BCE, how big it was, and which source says so. Includes the 26 places where sources disagree, with the ones now settled marked, and the list of what is still missing. |
+| [docs/metapontion/MASTERPLAN.md](docs/metapontion/MASTERPLAN.md) | The master plan and the 3D blockout: what is in them, how each part is placed, which choices were made, and how to rebuild them. |
+| [docs/metapontion/TEMPLE-A2.md](docs/metapontion/TEMPLE-A2.md) | Temple A II modelled in detail: what it shows, what each part rests on, what is assumed. |
 | [docs/metapontion/RECONSTRUCTION.md](docs/metapontion/RECONSTRUCTION.md) | What can be reconstructed now, area by area, and what blocks the rest. |
 | [docs/metapontion/PLAN-REGISTRATION.md](docs/metapontion/PLAN-REGISTRATION.md) | Measurements taken off the published plans: street-grid bearing, building positions in metres and coordinates. |
 | [docs/metapontion/SOURCES.md](docs/metapontion/SOURCES.md) | The documentation available: the standard publication of the site (Mertens 2006, read from a scan that is not redistributed here), 17 open-access items (papers, a thesis, database records, site pages) and one open survey dataset, how much of each was read, reuse terms, and what could not be obtained. |
 | [docs/metapontion/TAVOLE-PALATINE-SURVEY.md](docs/metapontion/TAVOLE-PALATINE-SURVEY.md) | The drone survey of the Temple of Hera at Tavole Palatine: contents, measurements, limits. |
-| [docs/metapontion/measurements.csv](docs/metapontion/measurements.csv) | 133 dimensions and positions, one per row, each with source, page and confidence. |
+| [docs/metapontion/measurements.csv](docs/metapontion/measurements.csv) | 148 dimensions and positions, one per row, each with source, page and confidence. |
 | [METAPONTION-BRIEF.md](METAPONTION-BRIEF.md) | The production brief: objective, source list, asset brief by district, acceptance criteria. |
 
 ## The picture so far
@@ -59,9 +65,12 @@ Both need `curl` and poppler (`pdftotext`, `pdftoppm`). The survey dataset is a 
 | `scripts/plan_grid.py` | Rotate a plan image upright and overlay a labelled pixel grid |
 | `scripts/plan_runs.py` | Measure line positions along scan lines of a plan, and fit a circle |
 | `scripts/plan_pca.py` | Measure the orientation and size of a drawn feature |
+| `scripts/build_masterplan.py` | Generate the master plan: the layout file in metres, the map file and the review drawing |
+| `scripts/build_blockout.py` | Build the 3D blockout from the layout file and render the review views (run with Blender) |
+| `scripts/build_temple_a2.py` | Build the detailed Temple A II and render its review views (run with Blender) |
 | `scripts/ocr_pdf.sh`, `scripts/ocr.swift` | Text-recognise a scanned PDF page by page, keeping the columns apart (German, English, Italian) |
 
-The `las_*` and `html_text` scripts use only the Python standard library. The `plan_*` scripts need Pillow and NumPy. The text recognition needs macOS with the Swift compiler.
+The `las_*`, `html_text` and `build_masterplan` scripts use only the Python standard library. `build_blockout.py` and `build_temple_a2.py` run inside Blender (5.2). The `plan_*` scripts need Pillow and NumPy. The text recognition needs macOS with the Swift compiler.
 
 ## Credits
 

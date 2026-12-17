@@ -148,6 +148,37 @@ The book behind fig. 4 was read after the measurements above were made (`[MERTEN
 
 How the 53° was obtained: on the photographed page the passage walls rise at 27.2° from the horizontal and the north arrow leans 10.8° clockwise from vertical. The circle measures 9% taller than wide in the photograph, so vertical distances were reduced by that factor before taking angles, which gives 25.3° and 11.8°. The bearing is 90° − 25.3° − 11.8° = 52.9°.
 
+## Further measurements for the master plan
+
+Taken on 17 December 2026 from the same 560–510 plan, to complete [MASTERPLAN.md](MASTERPLAN.md). All are read by eye from a gridded copy and share its 2 m accuracy unless noted. Positions are in metres from the centre of Temple A II: first along Plateia A toward the agora, then across toward the Bradano.
+
+| Feature | Reading |
+|---|---|
+| Sanctuary wall, west side | From (−36.9, +60.7) to the south-west corner at (−31.4, −44.8). About 3° off the street grid. The northern 24 m is drawn dotted. |
+| Sanctuary wall, south side | From the corner to (+4.8, −44.8) solid, then dotted to (+33.6, −44.8). Not drawn east of that. |
+| Plateia A as drawn | North line at −47.4, house fronts at −61.8 |
+| Temple A I trenches (dashed) | Centre about (+6, −5), turned to about 120° |
+| Rough votive stones (two stars) | (−28.4, +27.5) behind Temple B and (+66.0, +30.8) beyond its altar |
+| Dune platform, four corners | (+245.8, +54.8), (+278.2, +62.6), (+265.7, +108.0), (+238.4, +102.4). Sides 27.9 and 48.2 m, at about 113° and 23°. |
+| Dune platform stair | About 6.6 × 15.5 m, centred at (+238.7, +56.7) |
+| Assembly-building passages | About 49°, against 53° from Mertens's plan |
+| Northern double line | (−70.8, +88.4), (+100.7, +106.1), (+128.4, +112.4), then north-east to (+150.6, +135.7) |
+
+The northern double line is not labelled on the plan. On the whole-city plan the north wall runs along the north side of the sanctuary and turns north-east just past Plateia III in the same way, so the line is taken as the wall. The whole-city plan puts it some 30 m further north at the sanctuary, which is inside that plan's error.
+
+**From the whole-city plan** (calibrated at 1.9 m per pixel, good to about 10 percent): the west wall from the south-west corner near (−580, −805) north through the West Gate at (−563, −54) to a north-west corner near (−538, +191); the north wall from there east-south-east past the potters' quarter near (−300, +60) to join the line above. Plateia II is drawn about 118 m west of Plateia III and Plateia I about 350 m west of II.
+
+**From Mertens's temple plans** (Abb. 260, scaled on the published column spacings and foundation lengths):
+
+| Item | As drawn |
+|---|---|
+| Temple A II inner building | About 32 × 9.8 m outside. Its rear wall stands about 5.2 m inside the rear column axis; its antae about 11.6 m behind the front column axis. The door wall is about 5.9 m behind the antae. |
+| Temple A II interior columns | Seven on each side over about 18.3 m, about 2.9 m either side of the axis |
+| Temple B II column spacing | About 2.76–2.79 m on fronts and flanks |
+| Temple B II inner building | About 24.2 × 10.3 m outside; porch columns about 2.25 m apart |
+
+**Zeus Agoraios enclosure** (Mertens Abb. 282): turned to about 116° and 26°, good to about 8°.
+
 ## Limits
 
 - The plans are scans of printed drawings reproduced in a thesis. Positions are good to about 2 m in the sanctuary and less certain toward the edges of the sheet, where there is nothing to check against.
