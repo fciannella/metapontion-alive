@@ -10,6 +10,8 @@ The viewer takes the walk. A guide gives us a reason to turn a corner, notice a 
 
 [Read the viewer engagement proposal](viewer-engagement.md) for the suggested documentary and fiction balance, companion roles and a five-minute pilot outline.
 
+[From the river to the temples](river-to-temple.md) is a separate 1 min 40 s visual study of the walk through Metapontion and its distance from the sea. The pilot decisions below remain open.
+
 ## 1. Who are we making this for?
 
 **Proposed primary audience** — Intellectually curious adults, roughly 25–65, who enjoy cultural travel, historical fiction, philosophy and beautifully filmed documentaries. Assume curiosity and no prior knowledge of Metapontion. Give a well-read viewer something to discover too.
