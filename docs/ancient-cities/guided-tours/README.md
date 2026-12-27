@@ -8,6 +8,8 @@ Format · A five-minute guided walk through a reconstructed city, with a differe
 
 The viewer takes the walk. A guide gives us a reason to turn a corner, notice a detail or stop to listen. By the end we should know our way around a small part of the city and understand something about the people who lived there.
 
+[Read the viewer engagement proposal](viewer-engagement.md) for the suggested documentary and fiction balance, companion roles and a five-minute pilot outline.
+
 ## 1. Who are we making this for?
 
 **Proposed primary audience** — Intellectually curious adults, roughly 25–65, who enjoy cultural travel, historical fiction, philosophy and beautifully filmed documentaries. Assume curiosity and no prior knowledge of Metapontion. Give a well-read viewer something to discover too.
