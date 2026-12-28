@@ -1,5 +1,9 @@
 # In Search of Pythagoras’ House
 
+**Latest documentary proposal** · [Metapontion · The City of Pythagoras (7:30)](metapontion-v05.md) · [Park plans and 3D layout check](metapontion-board-check.md) · [Current narrated cut (5:18)](metapontion-v04.md)
+
+## Original illustrated screenplay
+
 **Ancient Cities · Metapontum / Metapontion · Illustrated draft 01 · 05:00**
 
 [Open the illustrated screenplay PDF](./screenplay.pdf) · [Guided tours](../README.md) · [Earlier geography study](../river-to-temple.md)
